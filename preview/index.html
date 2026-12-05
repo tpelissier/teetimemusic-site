@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TeeTimeMusic · Music, and the apps that help you play it</title>
+<meta name="description" content="TeeTimeMusic makes Fret Recall and Daily Maestro, practice apps for musicians, and LoFi music by itmusicman. Free metronome, tuner, music glossary and a daily dose of inspiration.">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<link rel="stylesheet" href="site.css?v=20261205">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></symbol>
+  <symbol id="i-apps" viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path fill="currentColor" d="M9 3v11.6A3.5 3.5 0 1 0 11 18V8h8V3z"/></symbol>
+  <symbol id="i-watch" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v14H3zm7 3v8l6-4z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7l-7 4.5z"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="currentColor" d="M21 7a5 5 0 0 1-6.6 4.7l-8 8a2 2 0 0 1-2.8-2.8l8-8A5 5 0 0 1 17.3 2.3L14 5.6l.6 3.8 3.8.6 3.3-3.3c.2.4.3.9.3 1.3z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zm8 0h4v16h-4z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6 10.6 12 5 6.4z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h11a3 3 0 0 1 3 3v15H7a2 2 0 0 1-2-2zm2 14v2h10v-2z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h2v11H5V10zm2 0h6V7a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="i-metro" viewBox="0 0 24 24"><path fill="currentColor" d="M9.5 2h5l4.5 20H5zm1.6 2L7.6 20h8.8l-1.5-6.6-3.9 3.9-1-1 4.5-4.5L13 4z"/></symbol>
+  <symbol id="i-tuner" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4a10 10 0 0 1 10 10h-2a8 8 0 0 0-16 0H2A10 10 0 0 1 12 4zm-1 4h2v8h-2zM11 18h2v2h-2z"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" d="M4 18v-5a7 7 0 0 1 6-7v3a4 4 0 0 0-3 4h3v5zm10 0v-5a7 7 0 0 1 6-7v3a4 4 0 0 0-3 4h3v5z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h2v18H5zm3 1h11l-3 4 3 4H8z"/></symbol>
+</svg>
+
+<div class="wrap" id="top">
+  <div class="topbar">
+    <a class="glassbtn" href="index.html" aria-label="TeeTimeMusic home"><span class="mark" aria-hidden="true">T</span></a>
+    <button class="glassbtn" id="toolsBtn" aria-label="Open tools" aria-expanded="false" aria-controls="drawer"><svg aria-hidden="true"><use href="#i-wrench"/></svg></button>
+  </div>
+  <h1 class="title">TeeTimeMusic</h1>
+
+  <div class="hero">
+    <h2>Music, and the apps that help you play it.</h2>
+    <p>Practice apps for musicians who show up every day, and LoFi music made in the same studio.</p>
+    <div class="tiles">
+      <a class="tile" href="#apps"><small>On the App Store</small><strong>Fret Recall</strong></a>
+      <a class="tile" href="#apps"><small>Coming soon</small><strong>Daily Maestro</strong></a>
+      <a class="tile" href="#music"><small>Newest single</small><strong>Make Lemonade</strong></a>
+      <a class="tile" href="tools.html"><small>Free to use</small><strong>Metronome &amp; tuner</strong></a>
+    </div>
+    <div class="foot">Made by a musician, for the hours you put in on your instrument.</div>
+  </div>
+
+  <section id="today" aria-labelledby="today-h">
+    <div class="sechead"><h2 id="today-h">Today</h2><span id="todayDate"></span></div>
+    <div class="grid2">
+      <div class="card quote" style="--tint:#ffb547">
+        <div class="kicker">Daily inspiration</div>
+        <blockquote id="quoteText"></blockquote>
+        <cite id="quoteBy"></cite>
+      </div>
+      <div id="tod" style="display:contents"></div>
+    </div>
+  </section>
+
+  <section id="apps" aria-labelledby="apps-h">
+    <div class="sechead"><h2 id="apps-h">Apps</h2><span>iPhone &amp; iPad</span></div>
+    <div class="card" style="--tint:#ffb547">
+      <div class="app">
+        <img src="fret-recall-icon.png" alt="Fret Recall app icon">
+        <div><div class="kicker">On the App Store</div><h3>Fret Recall</h3><p>Learn every note on the bass and guitar neck, with drills that find your weak spots. 4- and 5-string bass and 6-string guitar.</p></div>
+        <a class="pill solid" href="https://apps.apple.com/app/id6819912638">App Store</a>
+      </div>
+    </div>
+    <div class="card" style="--tint:#0a84ff">
+      <div class="app">
+        <img src="daily-maestro-icon.png" alt="Daily Maestro app icon">
+        <div><div class="kicker">Coming soon</div><h3>Daily Maestro</h3><p>Log every session, break songs into sections, build routines and keep your streak, with a metronome, tuner and recorder built in.</p></div>
+        <span class="pill soft">Coming soon</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="music" aria-labelledby="music-h">
+    <div class="sechead"><h2 id="music-h">Music by itmusicman</h2><span>LoFi &amp; Chillhop</span></div>
+    <div class="shelf">
+      <a class="album" href="https://distrokid.com/hyperfollow/itmusicman/make-lemonade" style="--glow:radial-gradient(#ffb547,#ff7a59)">
+        <div class="art"><img src="make-lemonade.jpg" alt="Make Lemonade cover art" loading="lazy"></div>
+        <strong>Make Lemonade</strong><span>Single · 2026</span>
+      </a>
+      <a class="album" href="https://distrokid.com/hyperfollow/itmusicman/its-tee-time" style="--glow:radial-gradient(#40c8e0,#0a84ff)">
+        <div class="art"><img src="its-tee-time.jpg" alt="It&#8217;s Tee Time cover art" loading="lazy"></div>
+        <strong>It&#8217;s Tee Time</strong><span>Single</span>
+      </a>
+      <a class="album" href="https://distrokid.com/hyperfollow/itmusicman/going-somewhere" style="--glow:radial-gradient(#ff4f9a,#8e6cff)">
+        <div class="art"><img src="going-somewhere.jpg" alt="Going Somewhere cover art" loading="lazy"></div>
+        <strong>Going Somewhere</strong><span>Album · 7 tracks · 2024</span>
+      </a>
+    </div>
+    <div class="card" style="--tint:#ff4f9a;margin-top:6px">
+      <div class="kicker" style="margin-bottom:6px">Hear a preview</div>
+      <div class="track" data-src="audio/make-lemonade.m4a">
+        <img src="make-lemonade.jpg" alt="" loading="lazy">
+        <div><strong>Make Lemonade</strong><span>Single</span></div>
+        <a class="listen" href="https://distrokid.com/hyperfollow/itmusicman/make-lemonade">Listen everywhere</a>
+        <button class="play" aria-label="Play preview of Make Lemonade"><span class="ring"></span><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="track" data-src="audio/its-tee-time.m4a">
+        <img src="its-tee-time.jpg" alt="" loading="lazy">
+        <div><strong>It&#8217;s Tee Time</strong><span>Single</span></div>
+        <a class="listen" href="https://distrokid.com/hyperfollow/itmusicman/its-tee-time">Listen everywhere</a>
+        <button class="play" aria-label="Play preview of It&#8217;s Tee Time"><span class="ring"></span><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="track" data-src="audio/midnight-thoughts.m4a">
+        <img src="going-somewhere.jpg" alt="" loading="lazy">
+        <div><strong>Midnight Thoughts</strong><span>Going Somewhere</span></div>
+        <a class="listen" href="https://distrokid.com/hyperfollow/itmusicman/going-somewhere">Listen everywhere</a>
+        <button class="play" aria-label="Play preview of Midnight Thoughts"><span class="ring"></span><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="track" data-src="audio/healing-lullaby.m4a">
+        <img src="going-somewhere.jpg" alt="" loading="lazy">
+        <div><strong>Healing Lullaby</strong><span>Going Somewhere</span></div>
+        <a class="listen" href="https://distrokid.com/hyperfollow/itmusicman/going-somewhere">Listen everywhere</a>
+        <button class="play" aria-label="Play preview of Healing Lullaby"><span class="ring"></span><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="track" data-src="audio/making-moves.m4a">
+        <img src="going-somewhere.jpg" alt="" loading="lazy">
+        <div><strong>Making Moves</strong><span>Going Somewhere</span></div>
+        <a class="listen" href="https://distrokid.com/hyperfollow/itmusicman/going-somewhere">Listen everywhere</a>
+        <button class="play" aria-label="Play preview of Making Moves"><span class="ring"></span><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+      </div>
+    </div>
+    <div class="card" id="support" style="--tint:#ff7a59">
+      <div class="kicker">Support indie music</div>
+      <h3 style="margin:4px 0 6px;font-size:22px">Buy a track, name your price</h3>
+      <p style="margin:0;color:var(--muted)">Direct downloads, $1 or more, are coming soon. Buying direct puts more of your money in the artist&#8217;s pocket than a stream ever will.</p>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="watch-h">
+    <div class="sechead"><h2 id="watch-h">Watch</h2><a href="https://www.youtube.com/channel/UCzY0B1D-aGcYIlo43ZpuVEw">itmusicman on YouTube</a></div>
+    <div class="card" style="--tint:#ff3b30">
+      <div class="video"><button id="ytBtn" aria-label="Play itmusicman videos" style="background-image:url('https://i.ytimg.com/vi/TffDOUfLhLg/hqdefault.jpg')"></button></div>
+      <p class="muted">Albums, sessions and practice videos. App tutorials are on the way.</p>
+    </div>
+  </section>
+
+  <section id="practice" aria-labelledby="practice-h">
+    <div class="sechead"><h2 id="practice-h">Practice</h2><a href="tools.html">Open the tools</a></div>
+    <div class="grid2">
+      <div class="card" style="--tint:#ff7a59">
+        <div class="kicker" id="chMonth">This month&#8217;s challenge</div>
+        <h3 style="margin:4px 0 4px;font-size:22px" id="chTitle"></h3>
+        <p style="margin:0;color:var(--muted)" id="chText"></p>
+        <div class="days" id="chDays" role="group" aria-label="Days you practiced"></div>
+        <p class="fine" id="chCount"></p>
+      </div>
+      <div class="card" style="--tint:#30d158">
+        <div class="kicker">Free practice tools</div>
+        <h3 style="margin:4px 0 4px;font-size:22px">Metronome, tuner and glossary</h3>
+        <p style="margin:0 0 14px;color:var(--muted)">Right in your browser, nothing to install. The tuner listens on your device only; no sound is sent anywhere.</p>
+        <div class="btnrow">
+          <a class="pill solid" href="tools.html#metronome">Metronome</a>
+          <a class="pill soft" href="tools.html#tuner">Tuner</a>
+          <a class="pill soft" href="glossary.html" style="--tint:#8e6cff">Maestro&#8217;s Glossary</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" aria-labelledby="book-h">
+    <div class="sechead"><h2 id="book-h">Book of the month</h2><span id="bookMonth"></span></div>
+    <div class="card" style="--tint:#40c8e0">
+      <div class="book">
+        <div class="cover" aria-hidden="true"><span>Effortless Mastery</span><small>Kenny Werner</small></div>
+        <div>
+          <div class="kicker">Musicianship</div>
+          <h3>Effortless Mastery</h3>
+          <p>Kenny Werner, a jazz pianist and teacher, on getting out of your own way: playing from calm instead of fear, practicing so that what you know becomes natural, and letting go of the need to sound impressive. A book many players say changed how they practice.</p>
+          <div class="btnrow">
+            <a class="pill solid" id="bookBuy" href="#" rel="sponsored noopener">Get it on Amazon</a>
+            <a class="pill soft" href="https://www.audible.com/pd/Effortless-Mastery-Audiobook/B09D582N3C" rel="noopener">Hear a sample on Audible</a>
+          </div>
+          <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="sechead"><h2 id="contact-h">About &amp; contact</h2></div>
+    <div class="card" style="--tint:#8e6cff">
+      <div class="info">
+        <div><h3>About</h3><p style="margin:0">TeeTimeMusic is the home of Tee, a musician who also builds software. The apps grew out of his own practice, and the music is made in the same studio.</p></div>
+        <div><h3>Contact</h3><p style="margin:0"><a href="mailto:tee@teetimemusic.com">tee@teetimemusic.com</a></p></div>
+        <div><h3>Privacy</h3><p style="margin:0">The apps collect no data. <a href="https://dailymaestro.net/privacy.html">Privacy policy</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>&copy; 2026 TeeTimeMusic LLC</footer>
+</div>
+<nav class="tabbar" aria-label="Sections">
+  <a href="#top" class="on"><svg aria-hidden="true"><use href="#i-home"/></svg>Home</a>
+  <a href="#apps"><svg aria-hidden="true"><use href="#i-apps"/></svg>Apps</a>
+  <a href="#music"><svg aria-hidden="true"><use href="#i-music"/></svg>Music</a>
+  <a href="#practice"><svg aria-hidden="true"><use href="#i-metro"/></svg>Practice</a>
+  <a href="#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg>Contact</a>
+</nav>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Tools" aria-hidden="true">
+  <header><h2>Tools</h2><button class="glassbtn" id="closeBtn" aria-label="Close tools"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+  <h3>Practice</h3>
+  <div class="tools">
+    <a href="tools.html#metronome"><span class="ic" style="background:#ff7a59"><svg aria-hidden="true"><use href="#i-metro"/></svg></span>Metronome</a>
+    <a href="tools.html#tuner"><span class="ic" style="background:#30d158"><svg aria-hidden="true"><use href="#i-tuner"/></svg></span>Tuner</a>
+    <a href="glossary.html"><span class="ic" style="background:#8e6cff"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Maestro&#8217;s Glossary</a>
+    <a href="index.html#practice" data-close><span class="ic" style="background:#ff4f9a"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>Monthly challenge</a>
+  </div>
+  <h3>Listen &amp; watch</h3>
+  <div class="tools">
+    <a href="index.html#music" data-close><span class="ic" style="background:#ff4f9a"><svg aria-hidden="true"><use href="#i-music"/></svg></span>Song previews</a>
+    <a href="index.html#watch" data-close><span class="ic" style="background:#ff3b30"><svg aria-hidden="true"><use href="#i-watch"/></svg></span>YouTube</a>
+    <a href="https://open.spotify.com/artist/6BVcOOcvfREKb3u8ylHEZp"><span class="ic" style="background:#1db954"><svg aria-hidden="true"><use href="#i-music"/></svg></span>Spotify</a>
+    <a href="index.html#support" data-close><span class="ic" style="background:#ffb547"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>Support indie music</a>
+  </div>
+  <h3>Read &amp; get inspired</h3>
+  <div class="tools">
+    <a href="index.html#today" data-close><span class="ic" style="background:#ffb547"><svg aria-hidden="true"><use href="#i-quote"/></svg></span>Daily inspiration</a>
+    <a href="index.html#book" data-close><span class="ic" style="background:#40c8e0"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Book of the month</a>
+  </div>
+  <h3>Apps</h3>
+  <div class="tools">
+    <a href="https://apps.apple.com/app/id6819912638"><span class="ic" style="background:#ffb547"><svg aria-hidden="true"><use href="#i-apps"/></svg></span>Fret Recall</a>
+    <a href="index.html#apps" data-close><span class="ic" style="background:#0a84ff"><svg aria-hidden="true"><use href="#i-apps"/></svg></span>Daily Maestro</a>
+  </div>
+  <h3>Get in touch</h3>
+  <div class="tools">
+    <a href="mailto:tee@teetimemusic.com"><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Email Tee</a>
+    <a href="https://dailymaestro.net/privacy.html"><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>Privacy</a>
+  </div>
+</aside>
+
+<script src="common.js?v=20261205"></script>
+<script src="glossary.js?v=20261205"></script>
+<script src="home.js?v=20261205"></script>
+</body>
+</html>

@@ -1,0 +1,3527 @@
+[
+{
+"id": "metronome",
+"term": "Metronome",
+"aliases": [],
+"category": "foundations",
+"definition": "A tool that clicks a steady pulse at whatever tempo you set, to help you keep perfect time.",
+"why": "It's an honest practice partner — it shows exactly where your timing rushes or drags so you can lock in. Great timing is learned, and this is how.",
+"try": "Set it to your song's tempo and play one bar, landing each note right on the click. If you keep getting ahead of it, slow it down.",
+"related": [
+"tempo",
+"bpm",
+"beat"
+],
+"demo": {
+"tempo": 80
+}
+},
+{
+"id": "interval",
+"term": "Interval",
+"aliases": [],
+"category": "foundations",
+"definition": "The distance between two notes — like a 3rd, a 5th, or an octave.",
+"why": "Intervals are the bricks of every melody and harmony; training your ear to recognize them makes songs far quicker to learn and sing in tune.",
+"try": "Sing the first two notes of a song you know cold — that famous \"leap\" is one interval. Once you know its sound, you'll hear it everywhere.",
+"related": [
+"ear-training",
+"octave",
+"scale"
+],
+"demo": {
+"notes": [
+"C4",
+"E4"
+]
+}
+},
+{
+"id": "tuner",
+"term": "Tuner",
+"aliases": [],
+"category": "foundations",
+"definition": "A tool that listens to a note and tells you if it's in tune — too high (sharp), too low (flat), or right on.",
+"why": "In-tune playing and singing is the foundation of sounding good; even slightly out of tune is felt by every listener.",
+"try": "Sustain a steady note and watch the tuner. Nudge your pitch until the needle sits centered — that sensation is \"in tune.\"",
+"related": [
+"pitch",
+"ear-training",
+"drone"
+],
+"demo": null
+},
+{
+"id": "drone",
+"term": "Drone",
+"aliases": [],
+"category": "foundations",
+"definition": "A single sustained pitch you sing or play against to check and hold your tuning.",
+"why": "Practicing over a drone trains your ear to stay locked in tune with a fixed reference — a classic pitch and ear builder.",
+"try": "Hold a drone on your song's home note and sing the scale over it, listening for where each note locks in (or clashes).",
+"related": [
+"tuner",
+"pitch",
+"ear-training"
+],
+"demo": null
+},
+{
+"id": "pitch",
+"term": "Pitch",
+"aliases": [],
+"category": "foundations",
+"definition": "How high or low a note sounds.",
+"why": "Matching pitch accurately is the single most important skill in singing or playing in tune — everything builds on it.",
+"try": "Play a note, then sing it back and check yourself on the tuner. Landing closer over time is real, trainable progress.",
+"related": [
+"note",
+"ear-training",
+"interval"
+],
+"demo": {
+"note": "A4"
+}
+},
+{
+"id": "note",
+"term": "Note",
+"aliases": [],
+"category": "foundations",
+"definition": "A single musical sound at a specific pitch — the basic unit everything's built from (A, B, C…).",
+"why": "Notes are the alphabet of music; chords, scales, and melodies are all just notes combined.",
+"try": "Play any note and name it, then string a few together — you've just made a melody.",
+"related": [
+"pitch",
+"scale",
+"melody"
+],
+"demo": {
+"note": "C4"
+}
+},
+{
+"id": "half-step",
+"term": "Half Step (semitone)",
+"aliases": [
+"semitone",
+"half step"
+],
+"category": "foundations",
+"definition": "The smallest step in music — one note to the very next one (e.g. one key to the key right beside it).",
+"why": "It's the basic unit of distance; every interval and scale is measured in half steps.",
+"try": "On a keyboard, play a key and the one immediately next to it (black keys count). That tiny move is a half step.",
+"related": [
+"whole-step",
+"interval",
+"sharp-flat"
+],
+"demo": {
+"notes": [
+"C4",
+"C#4"
+]
+}
+},
+{
+"id": "whole-step",
+"term": "Whole Step (tone)",
+"aliases": [
+"tone",
+"whole step"
+],
+"category": "foundations",
+"definition": "A distance of two half steps — skipping the note in between.",
+"why": "Major scales are built mostly from whole steps; knowing the pattern lets you build a scale starting anywhere.",
+"try": "Play a key, skip the very next one, and play the one after. That two-step jump is a whole step.",
+"related": [
+"half-step",
+"scale",
+"interval"
+],
+"demo": {
+"notes": [
+"C4",
+"D4"
+]
+}
+},
+{
+"id": "bar",
+"term": "Bar (measure)",
+"aliases": [
+"measure"
+],
+"category": "foundations",
+"definition": "A small chunk of music holding a set number of beats, marked off by vertical lines.",
+"why": "Bars organize the beat into countable groups so musicians can navigate a song (\"take it from bar 9\").",
+"try": "Count your song in groups that reset — 1-2-3-4, 1-2-3-4. Each group is one bar.",
+"related": [
+"beat",
+"time-signature",
+"downbeat"
+],
+"demo": null
+},
+{
+"id": "rest",
+"term": "Rest",
+"aliases": [],
+"category": "foundations",
+"definition": "A silence — a beat (or part of one) where you deliberately don't play or sing.",
+"why": "Space is part of music; rests let phrases breathe and make the notes around them speak louder.",
+"try": "In a busy line, honor the rests fully — count the silence like you'd count a note. The pauses are music too.",
+"related": [
+"phrasing",
+"beat",
+"articulation"
+],
+"demo": null
+},
+{
+"id": "ear-training",
+"term": "Ear Training",
+"aliases": [
+"ear training"
+],
+"category": "foundations",
+"definition": "Practicing to recognize pitches, intervals, and chords by sound alone.",
+"why": "A trained ear lets you learn songs faster, sing in tune, harmonize, and improvise — it's the musician's quiet superpower.",
+"try": "Spend a few minutes a day with the app's trainers. Short and regular beats long and rare — your ear sharpens fast.",
+"related": [
+"interval",
+"pitch",
+"drone"
+],
+"demo": null
+},
+{
+"id": "solfege",
+"term": "Solfège (do-re-mi)",
+"aliases": [
+"solfege",
+"do-re-mi",
+"solmization"
+],
+"category": "foundations",
+"definition": "Singing scale steps with syllables — do, re, mi, fa, sol, la, ti — to learn how a scale feels.",
+"why": "It links each note to its job in the key, training your ear to find pitches and sing harmony with confidence.",
+"try": "Sing \"do-re-mi-fa-sol-la-ti-do\" up your song's scale. \"Do\" is home — feel how each syllable wants to move.",
+"related": [
+"scale",
+"ear-training",
+"interval"
+],
+"demo": {
+"scale": [
+"C",
+"major"
+]
+}
+},
+{
+"id": "unison",
+"term": "Unison",
+"aliases": [],
+"category": "foundations",
+"definition": "Two or more people singing or playing the exact same note at the same time.",
+"why": "Singing in unison is the first step to singing together in tune — and harmony is what happens when you split off from it.",
+"try": "Match a note with the recording exactly — same pitch, no wobble. When you blend so it sounds like one voice, that's unison.",
+"related": [
+"pitch",
+"harmony",
+"interval"
+],
+"demo": {
+"note": "C4"
+}
+},
+{
+"id": "vibrato",
+"term": "Vibrato",
+"aliases": [],
+"category": "vocalTechnique",
+"definition": "A gentle, even wobble in pitch that warms and sustains a held note.",
+"why": "It's what makes a long note feel alive instead of flat and electronic — your voice's natural shimmer.",
+"try": "Hold a comfortable note straight for two beats, then let it relax into a slow, even pulse. Vibrato is a release, not a push.",
+"related": [
+"legato",
+"tessitura",
+"tone"
+],
+"demo": null
+},
+{
+"id": "head-voice",
+"term": "Head Voice",
+"aliases": [
+"head voice"
+],
+"category": "vocalTechnique",
+"definition": "Your higher, lighter register — the sound that feels like it resonates up in your head.",
+"why": "It lets you reach high notes freely instead of straining or shouting them.",
+"try": "Sigh down gently from a high \"ooh.\" Notice how light and forward it feels — that's head voice finding you.",
+"related": [
+"chest-voice",
+"mixed-voice",
+"falsetto"
+],
+"demo": null
+},
+{
+"id": "chest-voice",
+"term": "Chest Voice",
+"aliases": [
+"chest voice"
+],
+"category": "vocalTechnique",
+"definition": "Your lower, fuller register — the warm, speech-like sound you feel resonate in your chest.",
+"why": "It gives low and mid notes their power and warmth.",
+"try": "Speak \"hey!\" on a comfortable low pitch, then sing it. That grounded buzz is your chest voice.",
+"related": [
+"head-voice",
+"mixed-voice",
+"breath-support"
+],
+"demo": null
+},
+{
+"id": "mixed-voice",
+"term": "Mixed Voice",
+"aliases": [
+"mixed voice",
+"mix"
+],
+"category": "vocalTechnique",
+"definition": "A blend of chest and head voice that lets you climb through your range without a sudden flip.",
+"why": "It's the secret to smooth, powerful high notes that still sound like you — no jarring break.",
+"try": "Glide slowly from low to high on \"wee.\" Aim to keep the tone even right through the middle — that even spot is your mix.",
+"related": [
+"passaggio",
+"head-voice",
+"chest-voice"
+],
+"demo": null
+},
+{
+"id": "falsetto",
+"term": "Falsetto",
+"aliases": [],
+"category": "vocalTechnique",
+"definition": "A breathy, flute-like tone above your normal range, lighter than full head voice.",
+"why": "It's an expressive color — soft, vulnerable, floaty — for the top of a phrase.",
+"try": "On a high \"hoo,\" let the tone go airy and soft. Don't power it; let it float.",
+"related": [
+"head-voice",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "breath-support",
+"term": "Breath Support",
+"aliases": [
+"breath support",
+"support"
+],
+"category": "vocalTechnique",
+"definition": "Using your breath steadily, from low in your body, to power your sound.",
+"why": "It's the engine of everything — steady pitch, long phrases, real dynamics. Most vocal trouble is really a breath problem.",
+"try": "Breathe so your belly expands (not your shoulders), then sing a phrase imagining the breath, not your throat, doing the work.",
+"related": [
+"phrasing",
+"dynamics",
+"pitch"
+],
+"demo": null
+},
+{
+"id": "tessitura",
+"term": "Tessitura",
+"aliases": [],
+"category": "vocalTechnique",
+"definition": "The part of your range where a song mostly sits — not its highest note, but where it lives.",
+"why": "A song can feel exhausting even with no high notes if its tessitura sits in a tiring spot for you. Knowing it helps you pick songs and keys that fit.",
+"try": "For your current song, notice where most of the melody hangs out. If it's straining you, that's a tessitura (or key) worth adjusting.",
+"related": [
+"transpose",
+"head-voice",
+"key"
+],
+"demo": null
+},
+{
+"id": "melisma",
+"term": "Melisma",
+"aliases": [],
+"category": "vocalTechnique",
+"definition": "Singing several notes on a single syllable — those flowing \"runs.\"",
+"why": "It's the ornament behind gospel, soul, and pop riffs — expression poured into one word.",
+"try": "Take the word \"me\" and slide it through three or four nearby notes smoothly, like one connected ribbon.",
+"related": [
+"legato",
+"phrasing",
+"scale"
+],
+"demo": {
+"scale": [
+"C",
+"major"
+]
+}
+},
+{
+"id": "passaggio",
+"term": "Passaggio",
+"aliases": [
+"break"
+],
+"category": "vocalTechnique",
+"definition": "The transition zone where your voice wants to \"flip\" between chest and head voice.",
+"why": "It's where most cracks and strain happen — and where mixed voice smooths things out.",
+"try": "Find the note where your voice feels like it wants to break, then sing through it lightly on \"wee\" instead of pushing harder.",
+"related": [
+"mixed-voice",
+"head-voice",
+"chest-voice"
+],
+"demo": null
+},
+{
+"id": "a-cappella",
+"term": "A Cappella",
+"aliases": [
+"a cappella",
+"acappella"
+],
+"category": "vocalTechnique",
+"definition": "Singing with no instruments — voice alone (or voices together).",
+"why": "With nothing to lean on, your pitch and timing are fully exposed — the best test (and trainer) of both.",
+"try": "Sing your song's chorus a cappella, then check yourself against the track. Where you drift tells you what to shore up.",
+"related": [
+"pitch",
+"phrasing"
+],
+"demo": null
+},
+{
+"id": "dynamics",
+"term": "Dynamics",
+"aliases": [],
+"category": "dynamics",
+"definition": "How loud or soft the music is — and how that changes through a song.",
+"why": "Dynamics are emotion. A song sung all at one volume feels flat; rise and fall is what moves people.",
+"try": "In your song, find one line to sing softer and one to open up. Feel how the contrast tells the story.",
+"related": [
+"crescendo",
+"forte",
+"piano-dynamic",
+"accent"
+],
+"demo": null
+},
+{
+"id": "crescendo",
+"term": "Crescendo",
+"aliases": [],
+"category": "dynamics",
+"definition": "Gradually getting louder.",
+"why": "A well-placed swell builds tension and lifts a phrase to its peak — the musical equivalent of leaning in.",
+"try": "Take a held note or a rising line and grow it steadily from soft to strong. Keep the grow smooth, not a sudden jump.",
+"related": [
+"decrescendo",
+"dynamics"
+],
+"demo": {
+"progression": [
+"C",
+"C",
+"C"
+]
+}
+},
+{
+"id": "decrescendo",
+"term": "Decrescendo (diminuendo)",
+"aliases": [
+"diminuendo",
+"decrescendo"
+],
+"category": "dynamics",
+"definition": "Gradually getting softer.",
+"why": "Pulling back draws the listener closer and gives the next big moment room to land.",
+"try": "End a phrase by easing the volume down to a whisper while keeping the breath steady — fade, don't drop.",
+"related": [
+"crescendo",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "forte",
+"term": "Forte",
+"aliases": [
+"f"
+],
+"category": "dynamics",
+"definition": "Loud. (Marked f in music.)",
+"why": "It's the bold end of the range — power, joy, intensity.",
+"try": "Sing your strongest line forte, but keep it supported, not shouted — full, round, and free.",
+"related": [
+"piano-dynamic",
+"mezzo",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "piano-dynamic",
+"term": "Piano (dynamic)",
+"aliases": [
+"piano dynamic",
+"soft",
+"p"
+],
+"category": "dynamics",
+"definition": "Soft. (Marked p — yes, same word as the instrument, different meaning.)",
+"why": "Soft singing is intimate and trusting; it makes the listener lean in.",
+"try": "Sing a tender line piano — soft but still clear and connected, not breathy-by-accident.",
+"related": [
+"forte",
+"mezzo",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "mezzo",
+"term": "Mezzo",
+"aliases": [
+"mf",
+"mp",
+"mezzo-forte",
+"mezzo-piano"
+],
+"category": "dynamics",
+"definition": "\"Medium\" — mezzo-forte (mf) is medium-loud, mezzo-piano (mp) is medium-soft.",
+"why": "Most singing lives in the middle; mezzo is your home base to grow louder or softer from.",
+"try": "Set your verse at a comfortable mezzo, then save forte for the chorus so it actually feels like a lift.",
+"related": [
+"forte",
+"piano-dynamic",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "accent",
+"term": "Accent",
+"aliases": [],
+"category": "dynamics",
+"definition": "Giving one note a little extra punch or emphasis.",
+"why": "Accents bring out the important words and the groove — they're how music points at things.",
+"try": "In a line, lean a touch harder on the word that carries the meaning. Let the rest stay relaxed around it.",
+"related": [
+"dynamics",
+"syncopation",
+"articulation"
+],
+"demo": null
+},
+{
+"id": "phrasing",
+"term": "Phrasing",
+"aliases": [],
+"category": "expression",
+"definition": "How you shape a musical line — where you breathe, lean, stretch, and release.",
+"why": "Two singers can hit the same notes and only one moves you. Phrasing is that difference — it's musical sentences, not just words.",
+"try": "Speak your song's lyric like you mean it, noticing where you'd naturally pause and stress. Then sing it with those same instincts.",
+"related": [
+"breath-support",
+"dynamics",
+"legato"
+],
+"demo": null
+},
+{
+"id": "legato",
+"term": "Legato",
+"aliases": [],
+"category": "expression",
+"definition": "Smooth and connected — notes flowing into each other with no gaps.",
+"why": "Legato is the sound of beauty and longing; it's how a line sings rather than stutters.",
+"try": "Sing a phrase as one unbroken ribbon of sound, gliding between notes without re-attacking each one.",
+"related": [
+"staccato",
+"phrasing",
+"melisma"
+],
+"demo": {
+"progression": [
+"C",
+"Am",
+"F",
+"G"
+]
+}
+},
+{
+"id": "staccato",
+"term": "Staccato",
+"aliases": [],
+"category": "expression",
+"definition": "Short and detached — each note clipped, with space around it.",
+"why": "It's playful, crisp, and rhythmic — the opposite character to legato, and great for contrast.",
+"try": "Sing a line in short, bouncy \"ha-ha-ha\" notes, leaving a little silence between each.",
+"related": [
+"legato",
+"articulation",
+"accent"
+],
+"demo": null
+},
+{
+"id": "articulation",
+"term": "Articulation",
+"aliases": [],
+"category": "expression",
+"definition": "How clearly and in what style you start and shape each note (or word).",
+"why": "Clear articulation makes lyrics understandable and gives the line its character — smooth, crisp, gentle, sharp.",
+"try": "Over-pronounce the consonants of one line. Then dial it back to natural — you'll keep more clarity than before.",
+"related": [
+"legato",
+"staccato",
+"phrasing"
+],
+"demo": null
+},
+{
+"id": "rubato",
+"term": "Rubato",
+"aliases": [],
+"category": "expression",
+"definition": "Gently bending the tempo for expression — stealing a little time here, giving it back there.",
+"why": "It's how a performance breathes and feels human instead of metronomic — the heart of a ballad.",
+"try": "On an emotional line, linger a hair longer on the key word, then ease back into time. Feel, don't rush.",
+"related": [
+"tempo",
+"phrasing",
+"ritardando"
+],
+"demo": null
+},
+{
+"id": "tone",
+"term": "Tone (timbre)",
+"aliases": [
+"timbre",
+"tone color"
+],
+"category": "expression",
+"definition": "The color or character of a sound — bright, warm, breathy, edgy — apart from its pitch or volume.",
+"why": "Tone is your fingerprint. Two singers on the same note sound different because of it, and you can shape it to fit a song's mood.",
+"try": "Sing one line warm and rounded, then again brighter and more forward. Notice how the feeling changes with no note changing.",
+"related": [
+"vibrato",
+"articulation",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "tempo",
+"term": "Tempo",
+"aliases": [],
+"category": "tempo",
+"definition": "How fast or slow the music goes — its pulse, measured in beats per minute (BPM).",
+"why": "Tempo sets the whole feel. The same song at 70 vs 120 BPM can go from a lullaby to a celebration.",
+"try": "Set the metronome to your song's tempo and just breathe with the pulse before you play or sing a note.",
+"related": [
+"bpm",
+"beat",
+"rubato"
+],
+"demo": {
+"tempo": 80
+}
+},
+{
+"id": "bpm",
+"term": "BPM (beats per minute)",
+"aliases": [
+"beats per minute",
+"bpm"
+],
+"category": "tempo",
+"definition": "The number of beats in one minute — the exact measure of tempo.",
+"why": "It's how you nail a song's speed precisely and practice it slower, then build up.",
+"try": "Practice your tricky bar at half its real BPM until it's clean, then nudge it up 5 at a time.",
+"related": [
+"tempo",
+"beat",
+"time-signature"
+],
+"demo": {
+"tempo": 100
+}
+},
+{
+"id": "largo",
+"term": "Largo",
+"aliases": [],
+"category": "tempo",
+"definition": "A very slow, broad tempo (roughly 40–60 BPM).",
+"why": "It's the pace of solemn, spacious music — every note gets room to ring.",
+"try": "Sing a phrase largo and let each note fully bloom before the next. Resist the urge to hurry.",
+"related": [
+"tempo",
+"andante",
+"allegro"
+],
+"demo": {
+"tempo": 50
+}
+},
+{
+"id": "andante",
+"term": "Andante",
+"aliases": [],
+"category": "tempo",
+"definition": "A relaxed \"walking\" tempo (roughly 76–108 BPM).",
+"why": "It's the comfortable, strolling pace of countless ballads and folk tunes.",
+"try": "Tap a steady walking pace, set the metronome to match, and feel how natural andante sits.",
+"related": [
+"tempo",
+"largo",
+"allegro"
+],
+"demo": {
+"tempo": 92
+}
+},
+{
+"id": "allegro",
+"term": "Allegro",
+"aliases": [],
+"category": "tempo",
+"definition": "A bright, fast, lively tempo (roughly 120–156 BPM).",
+"why": "It's the energetic pace of upbeat, joyful music — momentum and drive.",
+"try": "Clap your song's groove allegro until it feels easy, then play along at that lift.",
+"related": [
+"tempo",
+"andante"
+],
+"demo": {
+"tempo": 132
+}
+},
+{
+"id": "ritardando",
+"term": "Ritardando",
+"aliases": [
+"rit.",
+"ritardando"
+],
+"category": "tempo",
+"definition": "Gradually slowing down (often near an ending). Short: rit.",
+"why": "A gentle slowdown signals \"we're arriving\" — it makes endings feel intentional and earned.",
+"try": "On your final line, ease the tempo back bit by bit so the last note settles instead of stops.",
+"related": [
+"accelerando",
+"rubato",
+"tempo"
+],
+"demo": null
+},
+{
+"id": "accelerando",
+"term": "Accelerando",
+"aliases": [
+"accel.",
+"accelerando"
+],
+"category": "tempo",
+"definition": "Gradually speeding up. Short: accel.",
+"why": "A controlled build of speed cranks up excitement and energy toward a peak.",
+"try": "Take a repeating phrase and let it inch faster each time — together with the music, not ahead of it.",
+"related": [
+"ritardando",
+"tempo"
+],
+"demo": null
+},
+{
+"id": "rhythm",
+"term": "Rhythm",
+"aliases": [],
+"category": "rhythm",
+"definition": "The pattern of long and short sounds and silences in time — the music's movement.",
+"why": "Rhythm is what makes you tap your foot or dance; getting it tight matters as much as hitting the right notes.",
+"try": "Clap just the rhythm of your song's melody — no pitch, only the timing. If you can clap it confidently, singing or playing it gets much easier.",
+"related": [
+"beat",
+"tempo",
+"syncopation"
+],
+"demo": {
+"tempo": 100
+}
+},
+{
+"id": "beat",
+"term": "Beat",
+"aliases": [],
+"category": "rhythm",
+"definition": "The steady pulse you'd tap your foot to.",
+"why": "Everything in rhythm is measured against the beat — it's the grid the whole song stands on.",
+"try": "Start the metronome and tap exactly with it, not a hair early or late. Locking to the beat is a skill you can sharpen.",
+"related": [
+"downbeat",
+"tempo",
+"time-signature"
+],
+"demo": {
+"tempo": 100
+}
+},
+{
+"id": "downbeat",
+"term": "Downbeat",
+"aliases": [],
+"category": "rhythm",
+"definition": "Beat 1 — the strong first beat of each bar.",
+"why": "The downbeat is \"home.\" Landing on it together is what makes a band feel locked-in.",
+"try": "Count \"1-2-3-4\" with the music and give a little weight to each \"1.\" That's where the bar resets.",
+"related": [
+"beat",
+"time-signature",
+"pickup"
+],
+"demo": {
+"tempo": 100
+}
+},
+{
+"id": "time-signature",
+"term": "Time Signature",
+"aliases": [
+"time signature",
+"4/4",
+"3/4",
+"6/8"
+],
+"category": "rhythm",
+"definition": "Two stacked numbers (like 4/4 or 6/8) that tell you how many beats are in each bar and which note gets the beat.",
+"why": "It's the heartbeat pattern of the song — 4/4 feels like a march, 3/4 like a waltz, 6/8 like a gentle sway.",
+"try": "For your song, count the pulse in groups until it feels natural — most pop is \"1-2-3-4,\" a waltz is \"1-2-3.\"",
+"related": [
+"beat",
+"downbeat",
+"meter"
+],
+"demo": null
+},
+{
+"id": "meter",
+"term": "Meter",
+"aliases": [],
+"category": "rhythm",
+"definition": "How beats group into a repeating pattern of strong and weak pulses.",
+"why": "Meter is why a waltz feels different from a march even at the same speed — it's the shape of the pulse.",
+"try": "Sway or step to your song and notice the natural \"strong-weak\" grouping. That grouping is the meter.",
+"related": [
+"time-signature",
+"beat",
+"downbeat"
+],
+"demo": null
+},
+{
+"id": "syncopation",
+"term": "Syncopation",
+"aliases": [],
+"category": "rhythm",
+"definition": "Putting emphasis on the \"off\" beats — the spaces between the main pulses.",
+"why": "It's what makes music groove and feel funky instead of square. Most of what makes you move is syncopation.",
+"try": "Clap the steady beat, then add claps between the beats on \"and.\" Feel the pull that creates.",
+"related": [
+"swing",
+"accent",
+"beat"
+],
+"demo": null
+},
+{
+"id": "swing",
+"term": "Swing",
+"aliases": [],
+"category": "rhythm",
+"definition": "A lilting feel where pairs of notes are played long-then-short instead of even.",
+"why": "It's the heartbeat of jazz and blues — that loose, rolling \"doo-ba, doo-ba\" bounce.",
+"try": "Instead of even \"1-and-2-and,\" stretch it to \"1—-a-2—-a.\" That long-short lope is swing.",
+"related": [
+"rhythm",
+"syncopation",
+"triplet"
+],
+"demo": {
+"tempo": 120
+}
+},
+{
+"id": "triplet",
+"term": "Triplet",
+"aliases": [],
+"category": "rhythm",
+"definition": "Three evenly-spaced notes squeezed into the space of two.",
+"why": "Triplets add a rolling, circular feel — think \"trip-a-let, trip-a-let.\"",
+"try": "Say \"tri-pl-et\" evenly over a single beat, three syllables fitting where two notes would go.",
+"related": [
+"swing",
+"rhythm",
+"beat"
+],
+"demo": null
+},
+{
+"id": "pickup",
+"term": "Pickup (anacrusis)",
+"aliases": [
+"anacrusis",
+"pickup note",
+"pickup"
+],
+"category": "rhythm",
+"definition": "One or more notes that lead into beat 1 before the bar officially starts.",
+"why": "Tons of melodies don't start on the downbeat — they run up to it. Knowing this keeps your entrances confident.",
+"try": "Find where your song's melody starts. If the first words land just before the \"1,\" that's a pickup — count yourself in so you nail it.",
+"related": [
+"downbeat",
+"beat",
+"phrasing"
+],
+"demo": null
+},
+{
+"id": "harmony",
+"term": "Harmony",
+"aliases": [],
+"category": "harmony",
+"definition": "Two or more notes sounding together, and how those combinations support a melody.",
+"why": "Harmony is the emotional backdrop — the chords and supporting voices that give a melody its color and depth.",
+"try": "Sing your melody, then try holding a note a third above or below it against the recording. That's you making harmony.",
+"related": [
+"chord",
+"melody",
+"unison"
+],
+"demo": {
+"chord": "C E G"
+}
+},
+{
+"id": "chord",
+"term": "Chord",
+"aliases": [],
+"category": "harmony",
+"definition": "Two or more notes sounding together as one harmony.",
+"why": "Chords are the colors and mood under a melody — the harmonic ground a song stands on.",
+"try": "In your song's key, play its home chord and just sit in it. That's the color \"home\" sounds like.",
+"related": [
+"progression",
+"major-chord",
+"minor-chord"
+],
+"demo": {
+"chord": "C"
+}
+},
+{
+"id": "major-chord",
+"term": "Major Chord",
+"aliases": [
+"major chord",
+"major triad"
+],
+"category": "harmony",
+"definition": "The bright, \"happy\"-sounding basic chord, built from a major third.",
+"why": "It's the most common, most resolved sound in popular music — open and stable.",
+"try": "Play a major chord and hum its top note. Notice how settled and bright it feels.",
+"related": [
+"minor-chord",
+"major-7th",
+"tonic"
+],
+"demo": {
+"chord": "C"
+}
+},
+{
+"id": "minor-chord",
+"term": "Minor Chord",
+"aliases": [
+"minor chord",
+"minor triad"
+],
+"category": "harmony",
+"definition": "The darker, more \"sad\" or serious basic chord, built from a minor third.",
+"why": "It's the emotional shadow to major — wistful, tender, dramatic.",
+"try": "Play a minor chord right after a major one and feel the mood drop. That contrast is a songwriting superpower.",
+"related": [
+"major-chord",
+"relative-minor",
+"minor-7th"
+],
+"demo": {
+"chord": "Am"
+}
+},
+{
+"id": "dominant-7th",
+"term": "Dominant 7th",
+"aliases": [
+"dominant seventh",
+"V7",
+"dominant 7th"
+],
+"category": "harmony",
+"definition": "A major chord with an added flat-7th note that sounds restless and wants to resolve home.",
+"why": "It's the tension that makes a resolution feel satisfying — the V7→I \"coming home\" sound under countless songs.",
+"try": "Play a G7, then land on C — feel it pull home.",
+"related": [
+"dominant",
+"cadence",
+"tonic"
+],
+"demo": {
+"chord": "G7"
+}
+},
+{
+"id": "major-7th",
+"term": "Major 7th",
+"aliases": [
+"major seventh",
+"maj7"
+],
+"category": "harmony",
+"definition": "A major chord with a major-7th on top — lush, warm, and dreamy.",
+"why": "It's the soft, jazzy, \"floating\" color behind a lot of soul, R&B, and ballads.",
+"try": "Play a plain major chord, then add the major-7th color on top. Hear it go from bright to velvet.",
+"related": [
+"major-chord",
+"minor-7th",
+"voicing"
+],
+"demo": {
+"chord": "Cmaj7"
+}
+},
+{
+"id": "minor-7th",
+"term": "Minor 7th",
+"aliases": [
+"minor seventh",
+"m7"
+],
+"category": "harmony",
+"definition": "A minor chord with a flat-7th — smooth, mellow, and a little melancholy.",
+"why": "It softens a minor chord's edge; it's the cushiony sound under groove and neo-soul.",
+"try": "Compare a plain minor chord to its minor-7th version. The 7th rounds off the sadness into something cooler.",
+"related": [
+"minor-chord",
+"major-7th",
+"dominant-7th"
+],
+"demo": {
+"chord": "Am7"
+}
+},
+{
+"id": "suspended",
+"term": "Suspended Chord (sus)",
+"aliases": [
+"sus",
+"sus2",
+"sus4",
+"suspended chord"
+],
+"category": "harmony",
+"definition": "A chord that swaps its middle note for the one just above or below, leaving it open and unresolved.",
+"why": "\"Sus\" chords hang in the air, asking to resolve — great for building anticipation in an intro or chorus.",
+"try": "Play a sus chord, then resolve it to the plain major. Feel the little sigh of relief.",
+"related": [
+"chord",
+"dominant-7th",
+"cadence"
+],
+"demo": {
+"chord": "Csus4"
+}
+},
+{
+"id": "inversion",
+"term": "Inversion",
+"aliases": [],
+"category": "harmony",
+"definition": "Playing a chord with a note other than its root on the bottom.",
+"why": "Inversions let chords flow smoothly into each other without big jumps — smoother changes, smoother bass lines.",
+"try": "Play a chord, then play it again with the next note up on the bottom. Same chord, smoother move to the next one.",
+"related": [
+"voicing",
+"chord",
+"progression"
+],
+"demo": {
+"chord": "C/E"
+}
+},
+{
+"id": "voicing",
+"term": "Voicing",
+"aliases": [],
+"category": "harmony",
+"definition": "How you spread a chord's notes out — which ones, in what order, how high or low.",
+"why": "The same chord can sound thin or rich, tense or open, all depending on its voicing. It's the difference between a beginner and a pro sound.",
+"try": "Play a chord tightly bunched, then spread the same notes wide. Hear how much more open it feels.",
+"related": [
+"inversion",
+"chord",
+"major-7th"
+],
+"demo": {
+"chord": "Cmaj7"
+}
+},
+{
+"id": "progression",
+"term": "Progression",
+"aliases": [
+"chord progression"
+],
+"category": "harmony",
+"definition": "A sequence of chords played in order — the \"journey\" under a song.",
+"why": "Most songs are built on a short, repeating progression. Recognizing common ones lets you learn songs fast.",
+"try": "Play your song's chords in a loop until your ear can predict the next change before it comes.",
+"related": [
+"chord",
+"cadence",
+"key"
+],
+"demo": {
+"progression": [
+"C",
+"Am",
+"F",
+"G"
+]
+}
+},
+{
+"id": "cadence",
+"term": "Cadence",
+"aliases": [],
+"category": "harmony",
+"definition": "A chord move that creates a sense of pause or arrival — musical punctuation.",
+"why": "Cadences are how phrases breathe and how songs say \"this is the end of a thought.\" The V→I cadence is the strongest \"the end.\"",
+"try": "Play G7 then C at the end of a phrase. That \"landing\" feeling is a cadence at work.",
+"related": [
+"dominant-7th",
+"progression",
+"tonic"
+],
+"demo": {
+"progression": [
+"G7",
+"C"
+]
+}
+},
+{
+"id": "key",
+"term": "Key",
+"aliases": [],
+"category": "harmony",
+"definition": "The \"home base\" note and scale a song is built around.",
+"why": "The key tells you which notes and chords belong, where \"home\" is, and how high or low you'll be singing or playing.",
+"try": "Play your song's home note, wander up the scale, and come back to it. That gravity back home is the key.",
+"related": [
+"tonic",
+"key-signature",
+"transpose"
+],
+"demo": {
+"scale": [
+"C",
+"major"
+]
+}
+},
+{
+"id": "tonic",
+"term": "Tonic",
+"aliases": [],
+"category": "harmony",
+"definition": "The \"home\" note (and chord) of a key — where the music feels resolved.",
+"why": "Everything in a key is heard in relation to the tonic; arriving on it feels like coming home.",
+"try": "Hum up a scale and stop one note short — feel the itch to go one more. That last note is the tonic.",
+"related": [
+"key",
+"dominant",
+"scale"
+],
+"demo": {
+"note": "C4"
+}
+},
+{
+"id": "dominant",
+"term": "Dominant",
+"aliases": [],
+"category": "harmony",
+"definition": "The 5th degree of a key (and its chord) — the note that most strongly pulls back to home.",
+"why": "The dominant→tonic move is the engine of resolution in Western music; it's why endings feel like endings.",
+"try": "Play the 5th-degree chord of your key, then home. Feel the strong pull from one to the other.",
+"related": [
+"dominant-7th",
+"tonic",
+"cadence"
+],
+"demo": {
+"chord": "G"
+}
+},
+{
+"id": "relative-minor",
+"term": "Relative Minor",
+"aliases": [
+"relative minor"
+],
+"category": "harmony",
+"definition": "The minor key that shares all the same notes as a major key (a major's \"shadow,\" three steps down).",
+"why": "It explains why songs slip between happy and sad so easily — they're borrowing from their relative key.",
+"try": "From C major, find the minor chord three scale-steps down (A minor). Play both — same notes, opposite mood.",
+"related": [
+"key",
+"minor-chord",
+"tonic"
+],
+"demo": {
+"chord": "Am"
+}
+},
+{
+"id": "melody",
+"term": "Melody",
+"aliases": [],
+"category": "melody",
+"definition": "The main tune — the part you hum or sing.",
+"why": "It's the line a listener remembers; everything else supports it.",
+"try": "Hum your song's melody away from the recording. The spots you stumble are exactly where to slow down and learn.",
+"related": [
+"scale",
+"interval",
+"phrasing"
+],
+"demo": {
+"notes": [
+"C4",
+"D4",
+"E4",
+"G4",
+"E4",
+"C4"
+]
+}
+},
+{
+"id": "scale",
+"term": "Scale",
+"aliases": [],
+"category": "melody",
+"definition": "A ladder of notes in order, the building blocks a key's melodies and chords come from.",
+"why": "Knowing a song's scale tells you which notes will sound \"right\" — the difference between guessing and knowing.",
+"try": "Play or sing the scale of your song's key up and down a few times to soak the key's notes into your ear and fingers.",
+"related": [
+"key",
+"mode",
+"interval"
+],
+"demo": {
+"scale": [
+"C",
+"major"
+]
+}
+},
+{
+"id": "mode",
+"term": "Mode",
+"aliases": [
+"modes",
+"dorian",
+"mixolydian",
+"phrygian"
+],
+"category": "melody",
+"definition": "A scale flavor made by starting and centering on a different note of a parent scale (Dorian, Mixolydian, and others).",
+"why": "Modes give melodies distinct moods — Dorian's cool minor, Mixolydian's bluesy brightness — beyond plain major/minor.",
+"try": "Play a major scale, then play the same notes starting on the 2nd note (that's Dorian). Hear the new color.",
+"related": [
+"scale",
+"melody",
+"key"
+],
+"demo": {
+"scale": [
+"D",
+"dorian"
+]
+}
+},
+{
+"id": "arpeggio",
+"term": "Arpeggio",
+"aliases": [
+"broken chord"
+],
+"category": "melody",
+"definition": "A chord played one note at a time instead of all at once — a \"broken chord.\"",
+"why": "Arpeggios turn a static chord into flowing movement; they're everywhere from classical to pop intros.",
+"try": "Take a major chord and play its notes one after another, low to high and back. That ripple is an arpeggio.",
+"related": [
+"chord",
+"scale",
+"melody"
+],
+"demo": {
+"notes": [
+"C4",
+"E4",
+"G4",
+"C5"
+]
+}
+},
+{
+"id": "octave",
+"term": "Octave",
+"aliases": [],
+"category": "melody",
+"definition": "The distance from one note to the next note of the same name, higher or lower — they sound \"the same but higher.\"",
+"why": "It's why a man and a child can sing \"the same\" melody comfortably — one's an octave up. It frames your whole range.",
+"try": "Sing a note, then the same note an octave up. Same letter, same feel, new height.",
+"related": [
+"interval",
+"tessitura",
+"scale"
+],
+"demo": {
+"notes": [
+"C4",
+"C5"
+]
+}
+},
+{
+"id": "verse",
+"term": "Verse",
+"aliases": [],
+"category": "form",
+"definition": "The storytelling section of a song — same music each time, but new lyrics.",
+"why": "Verses carry the narrative and set up the chorus's emotional payoff.",
+"try": "Notice how your song's verses share a melody but change words — learn the melody once and you've got them all.",
+"related": [
+"chorus",
+"bridge",
+"hook"
+],
+"demo": null
+},
+{
+"id": "chorus",
+"term": "Chorus",
+"aliases": [],
+"category": "form",
+"definition": "The big, repeating \"hook\" section — usually the same words and melody every time.",
+"why": "It's the heart and the part everyone remembers; it's where a song lifts.",
+"try": "Give your chorus more energy and dynamics than the verse so the contrast makes it land.",
+"related": [
+"verse",
+"hook",
+"bridge"
+],
+"demo": null
+},
+{
+"id": "bridge",
+"term": "Bridge",
+"aliases": [],
+"category": "form",
+"definition": "A contrasting section that appears once, usually late in the song, to take it somewhere new.",
+"why": "The bridge breaks the verse-chorus pattern and refreshes the ear right before the final chorus hits hardest.",
+"try": "Find your song's bridge — the part that sounds different from everything else. Lean into that change of color.",
+"related": [
+"verse",
+"chorus",
+"hook"
+],
+"demo": null
+},
+{
+"id": "hook",
+"term": "Hook",
+"aliases": [],
+"category": "form",
+"definition": "The catchiest little phrase in a song — the bit that sticks in your head.",
+"why": "The hook is what sells a song; nailing it is what makes a cover feel right.",
+"try": "Sing just your song's hook a few times until it's effortless — it's the moment listeners are waiting for.",
+"related": [
+"chorus",
+"melody",
+"phrasing"
+],
+"demo": null
+},
+{
+"id": "vamp",
+"term": "Vamp",
+"aliases": [],
+"category": "form",
+"definition": "A short chord pattern repeated over and over, often to open, close, or improvise over.",
+"why": "Vamps create a hypnotic, open space — perfect for ad-libs, build-ups, and big endings.",
+"try": "Loop your song's ending chords and improvise a melody or riff on top. That repeating bed is a vamp.",
+"related": [
+"progression",
+"coda",
+"melisma"
+],
+"demo": {
+"progression": [
+"Am",
+"F",
+"C",
+"G"
+]
+}
+},
+{
+"id": "coda",
+"term": "Coda (tag)",
+"aliases": [
+"tag",
+"coda"
+],
+"category": "form",
+"definition": "A short ending section tacked on to wrap a song up — the musical \"the end.\"",
+"why": "A coda gives a song a deliberate finish instead of just stopping; \"tags\" often repeat the last line for effect.",
+"try": "Notice how your song ends — a repeated last line or a little extra phrase is the coda doing its job.",
+"related": [
+"vamp",
+"verse",
+"ritardando"
+],
+"demo": null
+},
+{
+"id": "key-signature",
+"term": "Key Signature",
+"aliases": [
+"key signature"
+],
+"category": "general",
+"definition": "The set of sharps or flats shown at the start of music that tells you which notes are altered for the whole piece.",
+"why": "It's shorthand for the key — read it once and you know which black keys (sharps/flats) belong all the way through.",
+"try": "Look up your song's key and note which sharps or flats come with it. Those are \"in the family.\"",
+"related": [
+"key",
+"sharp-flat",
+"transpose"
+],
+"demo": null
+},
+{
+"id": "sharp-flat",
+"term": "Sharp / Flat",
+"aliases": [
+"sharp",
+"flat",
+"accidental"
+],
+"category": "general",
+"definition": "A sharp (♯) raises a note by a half step; a flat (♭) lowers it by a half step.",
+"why": "They're how every note between the \"natural\" ones gets named — and why the same pitch can be called two things.",
+"try": "On a keyboard, play any white key, then the black key just to its right (sharp) and left (flat). That tiny step is a half step.",
+"related": [
+"key-signature",
+"interval",
+"octave"
+],
+"demo": {
+"notes": [
+"C4",
+"C#4"
+]
+}
+},
+{
+"id": "transpose",
+"term": "Transpose",
+"aliases": [],
+"category": "general",
+"definition": "Moving a whole song up or down to a different key, keeping the tune the same shape.",
+"why": "It's how you fit a song to your voice or instrument — lower it if the high notes strain, raise it if it sits too low.",
+"try": "If your song's highest notes are a fight, transpose it down a step or two and feel how much freer it sings.",
+"related": [
+"key",
+"tessitura",
+"key-signature"
+],
+"demo": null
+},
+{
+"id": "staff",
+"term": "Staff (stave)",
+"aliases": [
+"stave",
+"staff"
+],
+"category": "foundations",
+"definition": "The five lines and four spaces that music is written on — higher on the staff means higher in pitch.",
+"why": "It's the map every written part is drawn on. Once the lines and spaces feel familiar, reading stops being decoding and starts being music.",
+"try": "Pick one line of your part and name just the notes sitting on lines, then just the ones in spaces. Two small passes beat one big struggle.",
+"related": [
+"clef",
+"ledger-line",
+"note",
+"sight-reading"
+],
+"demo": null
+},
+{
+"id": "clef",
+"term": "Clef",
+"aliases": [
+"treble clef",
+"bass clef",
+"g clef",
+"f clef"
+],
+"category": "foundations",
+"definition": "The symbol at the start of the staff that tells you which line is which note — treble clef for higher parts, bass clef for lower ones.",
+"why": "The same dot means a different note in each clef, so the clef is the first thing to check before you play a single note.",
+"try": "Find the clef on your part. Treble clef curls around the G line; bass clef's two dots hug the F line. Use that one note as your anchor and count from it.",
+"related": [
+"staff",
+"ledger-line",
+"pitch"
+],
+"demo": null
+},
+{
+"id": "ledger-line",
+"term": "Ledger Line",
+"aliases": [
+"ledger lines",
+"leger line"
+],
+"category": "foundations",
+"definition": "A short extra line drawn above or below the staff for notes too high or low to fit on it.",
+"why": "Ledger lines are where reading slows down for most people — and where the exciting high and low notes often live.",
+"try": "Learn middle C first: it sits on one ledger line just below the treble staff and just above the bass staff. Count lines up or down from there.",
+"related": [
+"staff",
+"clef",
+"octave"
+],
+"demo": {
+"note": "C4"
+}
+},
+{
+"id": "dotted-note",
+"term": "Dotted Note",
+"aliases": [
+"dot",
+"dotted rhythm"
+],
+"category": "rhythm",
+"definition": "A dot after a note makes it last half again as long — a dotted half note lasts three beats instead of two.",
+"why": "Dotted rhythms give music its lilt and swagger; misread them and the whole phrase limps.",
+"try": "Clap a dotted quarter followed by an eighth: \"long-short, long-short.\" Say \"1 (2) and\" so the short note lands on the \"and.\"",
+"related": [
+"note-values",
+"rhythm",
+"tie"
+],
+"demo": null
+},
+{
+"id": "note-values",
+"term": "Note & Rest Values",
+"aliases": [
+"note values",
+"rest values",
+"whole note",
+"half note",
+"quarter note",
+"eighth note",
+"sixteenth note"
+],
+"category": "rhythm",
+"definition": "How long a note or rest lasts — whole, half, quarter, eighth, and sixteenth, each half the length of the one before.",
+"why": "Values tell you exactly how long to hold and how long to wait. Silence is written just as carefully as sound.",
+"try": "With the metronome on, hold one note for 4 clicks, then 2, then 1, then two notes per click. Feel each value halve.",
+"related": [
+"rest",
+"beat",
+"dotted-note",
+"subdivision"
+],
+"demo": {
+"tempo": 72
+}
+},
+{
+"id": "tie",
+"term": "Tie",
+"aliases": [],
+"category": "foundations",
+"definition": "A curved line joining two notes of the same pitch, so you play it once and hold it for both values.",
+"why": "Ties let notes ring across the bar line — a big part of how syncopated melodies are written.",
+"try": "Find a tie in your part. Play only the first note and keep holding through the second, counting out loud so you know where it ends.",
+"related": [
+"slur",
+"bar",
+"syncopation"
+],
+"demo": null
+},
+{
+"id": "slur",
+"term": "Slur",
+"aliases": [],
+"category": "expression",
+"definition": "A curved line over different notes that means play them smoothly connected — one bow, one breath, or one pick motion where you can.",
+"why": "Slurs shape phrases; they tell you which notes belong together like words in a sentence.",
+"try": "Play a slurred group with no gaps between notes (horns: tongue only the first; strings: one bow). Then play it separated and hear the difference.",
+"related": [
+"legato",
+"tie",
+"phrasing",
+"articulation"
+],
+"demo": null
+},
+{
+"id": "natural",
+"term": "Natural Sign",
+"aliases": [
+"natural",
+"natural sign"
+],
+"category": "foundations",
+"definition": "A sign (♮) that cancels a sharp or flat, putting the note back to its plain letter-name pitch.",
+"why": "Key signatures and earlier accidentals carry through the bar; the natural is how the page tells you \"not this time.\"",
+"try": "Circle every natural in your part and play each one slowly. These are the spots most often missed while sight-reading.",
+"related": [
+"sharp-flat",
+"key-signature",
+"bar"
+],
+"demo": null
+},
+{
+"id": "repeat-sign",
+"term": "Repeat Sign",
+"aliases": [
+"repeat",
+"repeat bar"
+],
+"category": "form",
+"definition": "A double bar line with two dots that tells you to go back and play a section again.",
+"why": "Repeats keep charts short. Knowing where to jump back to keeps the whole band on the same bar.",
+"try": "Look for the matching start-repeat (a bar line with the dots on its right side). If there isn't one, go back to the very beginning.",
+"related": [
+"first-second-ending",
+"da-capo",
+"bar"
+],
+"demo": null
+},
+{
+"id": "first-second-ending",
+"term": "First & Second Endings",
+"aliases": [
+"first ending",
+"second ending",
+"volta",
+"1st ending",
+"2nd ending"
+],
+"category": "form",
+"definition": "Numbered brackets over the last bars of a repeated section — play the first ending the first time, then skip it and play the second ending.",
+"why": "They let a section repeat with a different exit, which is how many verses lead into a chorus.",
+"try": "Trace the road map with your finger before you play: through ending 1, back to the repeat, then jump straight to ending 2.",
+"related": [
+"repeat-sign",
+"da-capo",
+"form-aaba"
+],
+"demo": null
+},
+{
+"id": "da-capo",
+"term": "D.C. (Da Capo)",
+"aliases": [
+"d.c.",
+"da capo",
+"d.c. al fine",
+"d.c. al coda",
+"fine"
+],
+"category": "form",
+"definition": "An instruction meaning \"go back to the beginning\" — D.C. al Fine means play until the word Fine; D.C. al Coda means play to \"To Coda,\" then jump to the coda.",
+"why": "It's how a two-page chart can hold a five-minute song. Miss it and you'll be the only one still playing.",
+"try": "Before you start, find every D.C., Fine, and coda sign and say the route out loud: \"top, to Fine, stop.\"",
+"related": [
+"dal-segno",
+"coda",
+"repeat-sign"
+],
+"demo": null
+},
+{
+"id": "dal-segno",
+"term": "D.S. (Dal Segno)",
+"aliases": [
+"d.s.",
+"dal segno",
+"segno",
+"d.s. al coda",
+"d.s. al fine",
+"the sign"
+],
+"category": "form",
+"definition": "An instruction meaning \"go back to the sign\" (an S with a slash and two dots) instead of the very beginning, then follow al Fine or al Coda.",
+"why": "It skips the intro on the way back, so a band can repeat the heart of a song without replaying the opening.",
+"try": "Find the sign in your chart and mark it with a sticky note or a bright circle — you'll find it in a hurry when the D.S. comes.",
+"related": [
+"da-capo",
+"coda",
+"intro"
+],
+"demo": null
+},
+{
+"id": "intro",
+"term": "Intro",
+"aliases": [
+"introduction"
+],
+"category": "form",
+"definition": "The opening section that sets up the song's key, tempo, and feel before the melody or vocal comes in.",
+"why": "A strong intro tells the band and the audience exactly where the song lives. It's also where the singer finds the first note.",
+"try": "Play just your song's intro twice in a row at performance tempo. Clean starts settle nerves for the whole song.",
+"related": [
+"outro",
+"verse",
+"count-in"
+],
+"demo": null
+},
+{
+"id": "outro",
+"term": "Outro",
+"aliases": [
+"ending",
+"outro vamp"
+],
+"category": "form",
+"definition": "The closing section that brings the song to its end — sometimes a fade, sometimes a vamp, sometimes a big hit.",
+"why": "Endings are what people remember, and they're where under-rehearsed bands fall apart. Decide yours ahead of time.",
+"try": "Agree on the ending before you play: how many times through, who cues the last chord, and whether it's a hold or a cut.",
+"related": [
+"coda",
+"vamp",
+"cut-off",
+"fermata"
+],
+"demo": null
+},
+{
+"id": "twelve-bar-blues",
+"term": "12-Bar Blues",
+"aliases": [
+"12 bar blues",
+"twelve bar blues",
+"blues form"
+],
+"category": "form",
+"definition": "A 12-bar chord pattern built on the I, IV, and V chords that's the backbone of blues, rock and roll, and loads of jazz.",
+"why": "It's the most common jam form there is. If you know it, you can play with almost anyone, anywhere.",
+"try": "In C: 4 bars of C7, 2 of F7, 2 of C7, then G7, F7, C7, G7. Loop it and count the bars out loud until you feel where you are without counting.",
+"related": [
+"blues-scale",
+"turnaround",
+"progression"
+],
+"demo": {
+"progression": [
+"C7",
+"C7",
+"C7",
+"C7",
+"F7",
+"F7",
+"C7",
+"C7",
+"G7",
+"F7",
+"C7",
+"G7"
+]
+}
+},
+{
+"id": "form-aaba",
+"term": "AABA Form",
+"aliases": [
+"aaba",
+"32-bar form",
+"song form"
+],
+"category": "form",
+"definition": "A song shape with a main 8-bar section (A) played twice, a contrasting bridge (B), then A once more — 32 bars in all.",
+"why": "It's the form of hundreds of jazz standards and classic songs. Knowing it means you never get lost in a solo.",
+"try": "Listen to a standard you love and raise a finger at each new section: A, A, B, A. Then count the bars in each.",
+"related": [
+"bridge",
+"verse",
+"turnaround"
+],
+"demo": null
+},
+{
+"id": "turnaround",
+"term": "Turnaround",
+"aliases": [],
+"category": "form",
+"definition": "A short chord pattern at the end of a section that leads you back to the start — often I-vi-ii-V.",
+"why": "Turnarounds are the signpost that says \"here we go again,\" and they keep the music moving instead of stalling.",
+"try": "Loop C, Am, Dm, G7 back to C. Feel how the last chord pushes you home.",
+"related": [
+"two-five-one",
+"progression",
+"twelve-bar-blues"
+],
+"demo": {
+"progression": [
+"C",
+"Am",
+"Dm7",
+"G7",
+"C"
+]
+}
+},
+{
+"id": "interlude",
+"term": "Interlude",
+"aliases": [
+"instrumental break"
+],
+"category": "form",
+"definition": "A short instrumental passage between sections that gives the singer a breath and the song a change of scene.",
+"why": "It resets the energy and often carries a hook of its own — the band's moment to speak.",
+"try": "Find the interlude in your song and learn it as its own little piece. It's usually where nerves make people rush.",
+"related": [
+"verse",
+"chorus",
+"bridge"
+],
+"demo": null
+},
+{
+"id": "fermata",
+"term": "Fermata",
+"aliases": [
+"hold",
+"bird's eye",
+"pause"
+],
+"category": "tempo",
+"definition": "A symbol (a dot under an arch) over a note or rest that means hold it longer than written, until the leader or the moment says move on.",
+"why": "Fermatas are where music breathes. In a group, all eyes go to the leader so everyone releases together.",
+"try": "Play to the fermata, hold it, and count a slow 4 in your head before moving on. Then try it shorter and longer and pick what serves the song.",
+"related": [
+"cut-off",
+"rubato",
+"outro"
+],
+"demo": null
+},
+{
+"id": "a-tempo",
+"term": "A Tempo / Tempo Primo",
+"aliases": [
+"a tempo",
+"tempo primo",
+"tempo I",
+"tempo 1"
+],
+"category": "tempo",
+"definition": "A tempo means return to the main tempo after slowing or speeding up; Tempo Primo (Tempo I) means go back to the opening tempo.",
+"why": "After a ritardando, everyone needs to land back in the same tempo at the same moment, or the groove falls apart.",
+"try": "Play a phrase, slow it down, then snap back to the click at \"a tempo.\" The snap back should feel clean, not gradual.",
+"related": [
+"ritardando",
+"rallentando",
+"tempo"
+],
+"demo": null
+},
+{
+"id": "rallentando",
+"term": "Rallentando",
+"aliases": [
+"rall.",
+"rallentando"
+],
+"category": "tempo",
+"definition": "A gradual slowing down, written rall. — in practice it works like a ritardando.",
+"why": "It lets a phrase or song wind down gracefully instead of slamming on the brakes.",
+"try": "Play the last four bars of your song and slow down a little more each bar, not all at once on the final chord.",
+"related": [
+"ritardando",
+"a-tempo",
+"fermata"
+],
+"demo": null
+},
+{
+"id": "adagio",
+"term": "Adagio",
+"aliases": [],
+"category": "tempo",
+"definition": "A slow, at-ease tempo — roughly 66 to 76 beats per minute.",
+"why": "Slow music leaves nowhere to hide: every note's tone and timing is exposed, which makes it great practice.",
+"try": "Play a scale at 70 BPM, one note per click. Make each note full and even until the click lands.",
+"related": [
+"largo",
+"andante",
+"tempo"
+],
+"demo": {
+"tempo": 70
+}
+},
+{
+"id": "moderato",
+"term": "Moderato",
+"aliases": [],
+"category": "tempo",
+"definition": "A moderate, middle-of-the-road tempo — roughly 108 to 120 beats per minute.",
+"why": "It's the comfortable \"walking briskly\" speed where a lot of pop and worship music lives.",
+"try": "Set the metronome to 112 and tap your foot. That's moderato — use it as a reference point for faster and slower marks.",
+"related": [
+"andante",
+"allegro",
+"tempo"
+],
+"demo": {
+"tempo": 112
+}
+},
+{
+"id": "presto",
+"term": "Presto",
+"aliases": [],
+"category": "tempo",
+"definition": "A very fast tempo — roughly 168 to 200 beats per minute.",
+"why": "Presto passages show off control as much as speed; they're built slowly and sped up in steps.",
+"try": "Learn a fast passage at half speed, then raise the metronome a few BPM at a time. Only move up when it's clean three times in a row.",
+"related": [
+"allegro",
+"slow-practice",
+"tempo"
+],
+"demo": {
+"tempo": 184
+}
+},
+{
+"id": "pianissimo-fortissimo",
+"term": "Pianissimo / Fortissimo",
+"aliases": [
+"pianissimo",
+"fortissimo",
+"pp",
+"ff",
+"ppp",
+"fff"
+],
+"category": "dynamics",
+"definition": "Pianissimo (pp) means very soft; fortissimo (ff) means very loud — the far ends of the volume range.",
+"why": "The biggest emotional moments live at these extremes. A real pp makes the room lean in; a real ff lifts it.",
+"try": "Play one note as softly as you can while it still sounds clearly, then as loudly as you can while it still sounds good. That's your real range.",
+"related": [
+"piano-dynamic",
+"forte",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "sforzando",
+"term": "Sforzando",
+"aliases": [
+"sfz",
+"sf",
+"sforzato"
+],
+"category": "dynamics",
+"definition": "A sudden, strong accent on a single note or chord, written sfz.",
+"why": "It's a jolt of drama — the musical exclamation mark that makes a hit land.",
+"try": "Play a soft line and hit one marked note hard, then drop straight back to soft. The drop back is as important as the hit.",
+"related": [
+"accent",
+"marcato",
+"subito"
+],
+"demo": null
+},
+{
+"id": "subito",
+"term": "Subito",
+"aliases": [
+"sub.",
+"subito piano",
+"subito forte"
+],
+"category": "dynamics",
+"definition": "Italian for \"suddenly\" — subito piano means drop to soft at once, with no gradual fade.",
+"why": "A sudden change grabs the ear far more than a gradual one. It's a favorite tool of great arrangers and conductors.",
+"try": "Play loudly for a bar, then go instantly soft on the next downbeat. Don't let the volume taper off early.",
+"related": [
+"dynamics",
+"sforzando",
+"decrescendo"
+],
+"demo": null
+},
+{
+"id": "tenuto",
+"term": "Tenuto",
+"aliases": [
+"ten."
+],
+"category": "expression",
+"definition": "A short line over a note that means hold it for its full value, often with a little extra weight.",
+"why": "Tenuto marks the notes the composer wants to linger on — a gentle lean, not a punch.",
+"try": "Play a tenuto note slightly fuller and right up to the next note with no gap. Compare it with a staccato version.",
+"related": [
+"articulation",
+"legato",
+"accent"
+],
+"demo": null
+},
+{
+"id": "marcato",
+"term": "Marcato",
+"aliases": [
+"strong accent"
+],
+"category": "expression",
+"definition": "A strong accent (^) — more forceful than a regular accent (>), each note marked and separate.",
+"why": "Marcato gives a line bite and authority, like a brass section punching a hit.",
+"try": "Play four notes: two with a regular accent, two marcato. Make the marcato ones clearly heavier and a touch separated.",
+"related": [
+"accent",
+"sforzando",
+"articulation"
+],
+"demo": null
+},
+{
+"id": "ghost-note",
+"term": "Ghost Note",
+"aliases": [
+"ghost notes",
+"dead note",
+"muted note"
+],
+"category": "rhythm",
+"definition": "A very quiet, almost-felt note — often shown with parentheses or an x — that adds rhythm without much pitch or volume.",
+"why": "Ghost notes are the hidden glue of funk and R&B grooves on drums, bass, and guitar. They fill the space between the big notes.",
+"try": "Drummers: play soft snare taps between the backbeats. Bass and guitar: mute the string lightly with your fretting hand and pluck a percussive \"thud.\"",
+"related": [
+"groove",
+"backbeat",
+"dynamics"
+],
+"demo": null
+},
+{
+"id": "groove",
+"term": "Groove",
+"aliases": [],
+"category": "rhythm",
+"definition": "The repeating rhythmic feel of a song that makes people want to move.",
+"why": "Groove is more than correct rhythm — it's how the notes feel together. A simple part with great groove beats a busy part without it.",
+"try": "Pick a two-bar pattern from your song and loop it for two minutes with a drum loop. Keep it identical every time until it feels easy.",
+"related": [
+"pocket",
+"backbeat",
+"rhythm"
+],
+"demo": null
+},
+{
+"id": "pocket",
+"term": "Pocket",
+"aliases": [
+"in the pocket",
+"groove lock"
+],
+"category": "rhythm",
+"definition": "Playing locked in so tightly with the band's time that the groove feels settled and effortless.",
+"why": "Being \"in the pocket\" is one of the highest compliments a bassist or drummer can get. It's what makes a band feel good.",
+"try": "Play along with a recording and match the kick drum exactly with your bass or left hand. Listen for the moment the two sounds become one.",
+"related": [
+"groove",
+"subdivision",
+"metronome"
+],
+"demo": null
+},
+{
+"id": "subdivision",
+"term": "Subdivision",
+"aliases": [
+"subdivide"
+],
+"category": "rhythm",
+"definition": "Splitting each beat into smaller even parts — 2 eighths, 3 triplets, or 4 sixteenths.",
+"why": "Feeling the subdivision is the secret to steady time; it keeps you from rushing long notes and dragging fast ones.",
+"try": "Count \"1-e-and-a\" out loud while you play a slow passage. Turn on the metronome's subdivision so you can hear the in-between clicks.",
+"related": [
+"beat",
+"triplet",
+"note-values",
+"pocket"
+],
+"demo": {
+"tempo": 76
+}
+},
+{
+"id": "backbeat",
+"term": "Backbeat",
+"aliases": [
+"2 and 4"
+],
+"category": "rhythm",
+"definition": "The accent on beats 2 and 4 — usually the snare drum — that drives rock, pop, R&B, and gospel.",
+"why": "Where you feel the backbeat changes everything; clapping on 2 and 4 instead of 1 and 3 instantly makes music feel grooving.",
+"try": "Set the metronome to click only on 2 and 4 and play your song over it. It's harder at first, and it'll tighten your time fast.",
+"related": [
+"beat",
+"groove",
+"downbeat"
+],
+"demo": {
+"tempo": 96
+}
+},
+{
+"id": "shuffle",
+"term": "Shuffle",
+"aliases": [
+"shuffle feel"
+],
+"category": "rhythm",
+"definition": "A bouncy feel where each beat is split long-short using a triplet, like \"DUM-da DUM-da.\"",
+"why": "The shuffle powers blues, early rock, and a lot of country. It's closely related to swing but usually heavier and more driving.",
+"try": "Count triplets \"1-trip-let\" and play only on \"1\" and \"let.\" That long-short limp is the shuffle.",
+"related": [
+"swing",
+"triplet",
+"twelve-bar-blues"
+],
+"demo": {
+"tempo": 110
+}
+},
+{
+"id": "clave",
+"term": "Clave",
+"aliases": [
+"son clave",
+"rumba clave",
+"3-2",
+"2-3"
+],
+"category": "rhythm",
+"definition": "A two-bar rhythmic pattern (five hits) that is the rhythmic key of Afro-Cuban and much Latin music.",
+"why": "Every part in the band lines up with the clave; playing against it is a real clash in that music.",
+"try": "Clap 3-2 son clave: in bar 1 on 1, the \"and\" of 2, and 4; in bar 2 on 2 and 3. Loop it until it feels like a phrase, not a puzzle.",
+"related": [
+"syncopation",
+"groove",
+"polyrhythm"
+],
+"demo": null
+},
+{
+"id": "polyrhythm",
+"term": "Polyrhythm",
+"aliases": [
+"3 against 2",
+"cross-rhythm"
+],
+"category": "rhythm",
+"definition": "Two different rhythms played at the same time — like 3 evenly spaced notes against 2.",
+"why": "Polyrhythms create a rich, rolling tension, central to African, Latin, jazz, and progressive music.",
+"try": "Tap 2 with your left hand and 3 with your right. Say \"nice cup of tea\": both hands on \"nice,\" right on \"cup\" and \"tea,\" left on \"of.\"",
+"related": [
+"triplet",
+"clave",
+"rhythm"
+],
+"demo": null
+},
+{
+"id": "odd-meter",
+"term": "Odd Meter",
+"aliases": [
+"odd time",
+"odd time signature",
+"5/4",
+"7/8"
+],
+"category": "rhythm",
+"definition": "A time signature with an uneven count of beats per bar, like 5/4 or 7/8.",
+"why": "Odd meters give music a restless, off-balance momentum. They're easier when you feel them as groups of 2s and 3s.",
+"try": "Count 7/8 as \"1-2, 1-2, 1-2-3\" and clap on each 1. Once the groups feel natural, switch to the full count.",
+"related": [
+"time-signature",
+"meter",
+"subdivision"
+],
+"demo": null
+},
+{
+"id": "half-time-double-time",
+"term": "Half-Time / Double-Time",
+"aliases": [
+"half time",
+"double time",
+"half-time feel",
+"double-time feel"
+],
+"category": "rhythm",
+"definition": "Half-time makes the groove feel twice as slow (backbeat on 3) and double-time makes it feel twice as fast, while the chords keep the same tempo.",
+"why": "It's a classic way to change a section's energy without changing the song's tempo — a bridge that suddenly feels huge, or a solo that lifts.",
+"try": "Play your groove normally, then move the backbeat to beat 3 only. The chords haven't changed but the song feels like it opened up.",
+"related": [
+"backbeat",
+"groove",
+"tempo"
+],
+"demo": null
+},
+{
+"id": "anticipation",
+"term": "Anticipation (Push)",
+"aliases": [
+"push",
+"anticipation",
+"anticipated beat"
+],
+"category": "rhythm",
+"definition": "Playing a note or chord change slightly early — usually an eighth note before the beat — so it arrives ahead of the bar line.",
+"why": "Pushes add urgency and forward motion; they're everywhere in pop, funk, and Latin music, and the whole band needs to hit them together.",
+"try": "Find a chord change in your song and play it on the \"and\" of 4 instead of on the next 1. Hold it through the bar line.",
+"related": [
+"syncopation",
+"tie",
+"groove"
+],
+"demo": null
+},
+{
+"id": "circle-of-fifths",
+"term": "Circle of Fifths",
+"aliases": [
+"circle of fourths",
+"cycle of fifths"
+],
+"category": "harmony",
+"definition": "The 12 keys arranged in a circle, each a 5th from the next, so neighbors share all but one note.",
+"why": "It's the cheat sheet for key signatures, related keys, and the way chords love to move. Countless songs walk around it.",
+"try": "Play E7, A7, D7, G7, C. Each chord falls a 5th to the next — that's a walk around the circle, and why it sounds so inevitable.",
+"related": [
+"key-signature",
+"dominant",
+"modulation"
+],
+"demo": {
+"progression": [
+"E7",
+"A7",
+"D7",
+"G7",
+"C"
+]
+}
+},
+{
+"id": "diatonic",
+"term": "Diatonic",
+"aliases": [],
+"category": "harmony",
+"definition": "Using only the notes that belong to the key you're in.",
+"why": "Diatonic notes and chords sound \"at home\"; knowing them tells you what's safe and what will add color.",
+"try": "In C major, play a chord on each white key from C to B, using only white keys. Those seven chords are the diatonic chords of C.",
+"related": [
+"key",
+"scale",
+"chromatic"
+],
+"demo": {
+"progression": [
+"C",
+"Dm",
+"Em",
+"F",
+"G",
+"Am",
+"Bdim"
+]
+}
+},
+{
+"id": "chromatic",
+"term": "Chromatic",
+"aliases": [
+"chromatic scale"
+],
+"category": "harmony",
+"definition": "Using notes outside the key — or all 12 notes in a row, each a half step apart.",
+"why": "Chromatic notes add color, tension, and spice. Used well, they make a line sound sophisticated instead of plain.",
+"try": "Play a chromatic scale up one octave from your song's home note, every half step, slow and even. Then find one chromatic note in your song.",
+"related": [
+"diatonic",
+"half-step",
+"chromatic-approach"
+],
+"demo": {
+"notes": [
+"C4",
+"C#4",
+"D4",
+"D#4",
+"E4",
+"F4",
+"F#4",
+"G4",
+"G#4",
+"A4",
+"A#4",
+"B4",
+"C5"
+]
+}
+},
+{
+"id": "enharmonic",
+"term": "Enharmonic",
+"aliases": [
+"enharmonic equivalent"
+],
+"category": "harmony",
+"definition": "Two names for the same pitch — like F# and Gb.",
+"why": "The right name depends on the key and the chord, so charts may spell a note one way in one song and the other way in another.",
+"try": "Find a black key and name it both ways. Then ask: which name fits the key of the song I'm playing?",
+"related": [
+"sharp-flat",
+"key-signature",
+"half-step"
+],
+"demo": null
+},
+{
+"id": "modulation",
+"term": "Modulation (Key Change)",
+"aliases": [
+"key change",
+"modulate",
+"modulation"
+],
+"category": "harmony",
+"definition": "Moving a song from one key to another partway through.",
+"why": "A key change lifts the energy — think of the final chorus that jumps up a step and soars.",
+"try": "Sing or play your chorus, then play it again a half step higher. Feel the lift — that's the classic \"last chorus\" key change.",
+"related": [
+"key",
+"transpose",
+"circle-of-fifths"
+],
+"demo": {
+"progression": [
+"C",
+"G7",
+"C",
+"Ab7",
+"Db"
+]
+}
+},
+{
+"id": "pedal-point",
+"term": "Pedal Point",
+"aliases": [
+"pedal tone"
+],
+"category": "harmony",
+"definition": "A bass note that stays the same while the chords above it change.",
+"why": "It builds tension and anticipation; gospel and worship bands use it constantly to build toward a big moment.",
+"try": "Hold your song's home note in the bass while playing C, F, G and back over it. Hear the chords pull against the still note.",
+"related": [
+"drone",
+"slash-chord",
+"tonic"
+],
+"demo": {
+"progression": [
+"C",
+"F/C",
+"G/C",
+"C"
+]
+}
+},
+{
+"id": "tritone",
+"term": "Tritone",
+"aliases": [
+"augmented fourth",
+"diminished fifth",
+"flat five"
+],
+"category": "harmony",
+"definition": "The interval of three whole steps — exactly half an octave, like C up to F#.",
+"why": "It's the most restless interval there is, and it sits inside every dominant 7th chord. That tension is why V7 wants to resolve.",
+"try": "Play B and F together (the tritone inside G7), then move them in to C and E. Hear the tension melt.",
+"related": [
+"interval",
+"dominant-7th",
+"tritone-substitution"
+],
+"demo": {
+"notes": [
+"C4",
+"F#4"
+]
+}
+},
+{
+"id": "diminished",
+"term": "Diminished Chord",
+"aliases": [
+"dim",
+"diminished",
+"diminished triad",
+"°"
+],
+"category": "harmony",
+"definition": "A chord built from stacked minor 3rds — tense and unstable, like B-D-F.",
+"why": "Diminished chords are a dramatic bridge between other chords, full of pull and suspense.",
+"try": "Play Bdim, then C. Feel how badly the diminished chord wants to resolve up a half step.",
+"related": [
+"chord",
+"passing-chord",
+"leading-tone"
+],
+"demo": {
+"chord": "Bdim"
+}
+},
+{
+"id": "augmented",
+"term": "Augmented Chord",
+"aliases": [
+"aug",
+"augmented",
+"+",
+"augmented triad"
+],
+"category": "harmony",
+"definition": "A chord built from stacked major 3rds, like C-E-G# — bright, dreamy, and unresolved.",
+"why": "It adds a floating, \"something's about to happen\" color, often as a link between two chords.",
+"try": "Play C, then Caug, then F. The raised 5th rises one half step to land on a note of the next chord.",
+"related": [
+"chord",
+"major-chord",
+"voice-leading"
+],
+"demo": {
+"chord": "Caug"
+}
+},
+{
+"id": "extensions",
+"term": "Extensions (9, 11, 13)",
+"aliases": [
+"9th",
+"11th",
+"13th",
+"ninth",
+"eleventh",
+"thirteenth",
+"add9"
+],
+"category": "harmony",
+"definition": "Notes stacked above a chord's 7th — the 9th, 11th, and 13th — which are the 2nd, 4th, and 6th an octave up.",
+"why": "Extensions give jazz, gospel, R&B, and neo-soul their lush, rich sound.",
+"try": "Play C7, then add D on top to make C9. Same chord, but it suddenly sounds warmer and more open.",
+"related": [
+"voicing",
+"dominant-7th",
+"chord"
+],
+"demo": {
+"chord": "C3 E3 G3 Bb3 D4"
+}
+},
+{
+"id": "six-nine",
+"term": "6/9 Chord",
+"aliases": [
+"6/9",
+"six nine",
+"69 chord"
+],
+"category": "harmony",
+"definition": "A major chord with the 6th and 9th added and no 7th — like C, E, G, A, and D.",
+"why": "It's a warm, open, finished-sounding chord, beloved as a final chord in jazz, gospel, and bossa nova.",
+"try": "End your next song on a 6/9 instead of a plain major chord. On piano try C-G-E-A-D, spread out.",
+"related": [
+"extensions",
+"voicing",
+"major-chord"
+],
+"demo": {
+"chord": "C3 G3 E4 A4 D5"
+}
+},
+{
+"id": "slash-chord",
+"term": "Slash Chord",
+"aliases": [
+"slash chords",
+"over chord"
+],
+"category": "harmony",
+"definition": "A chord with a specific bass note written after a slash — C/E means a C chord with E in the bass.",
+"why": "Slash chords create smooth, walking bass lines and fresh colors without changing the chord on top.",
+"try": "Play C, C/E, F. Hear the bass step up smoothly — bassists: that /E is your note.",
+"related": [
+"inversion",
+"pedal-point",
+"voice-leading"
+],
+"demo": {
+"progression": [
+"C",
+"C/E",
+"F"
+]
+}
+},
+{
+"id": "two-five-one",
+"term": "ii-V-I",
+"aliases": [
+"2-5-1",
+"ii V I",
+"two five one"
+],
+"category": "harmony",
+"definition": "The chord progression built on the 2nd, 5th, and 1st degrees of a key — in C: Dm7, G7, Cmaj7.",
+"why": "It's the single most important progression in jazz and a staple of gospel and pop; learn it in all 12 keys and you'll recognize it everywhere.",
+"try": "Play Dm7, G7, Cmaj7 slowly. Then move it to F (Gm7, C7, Fmaj7) using the circle of fifths.",
+"related": [
+"progression",
+"dominant-7th",
+"guide-tones",
+"circle-of-fifths"
+],
+"demo": {
+"progression": [
+"Dm7",
+"G7",
+"Cmaj7"
+]
+}
+},
+{
+"id": "passing-chord",
+"term": "Passing Chord",
+"aliases": [
+"passing chords",
+"passing diminished"
+],
+"category": "harmony",
+"definition": "A quick chord slipped between two main chords to connect them smoothly.",
+"why": "Passing chords add motion and polish; they're how players turn a plain progression into a gospel or jazz one.",
+"try": "Play C to Dm7, then add C#dim between them. The bass now climbs by half steps: C, C#, D.",
+"related": [
+"diminished",
+"voice-leading",
+"chromatic"
+],
+"demo": {
+"progression": [
+"C",
+"C#dim",
+"Dm7"
+]
+}
+},
+{
+"id": "tritone-substitution",
+"term": "Tritone Substitution",
+"aliases": [
+"tritone sub",
+"substitution",
+"reharmonization"
+],
+"category": "harmony",
+"definition": "Replacing a dominant 7th chord with the dominant 7th a tritone away — Db7 instead of G7 — since they share the same tension notes.",
+"why": "It gives a smooth, chromatic bass line into the next chord and a classic jazz sound.",
+"try": "Play Dm7, G7, Cmaj7. Now play Dm7, Db7, Cmaj7. The bass slides down by half steps: D, Db, C.",
+"related": [
+"tritone",
+"two-five-one",
+"dominant-7th"
+],
+"demo": {
+"progression": [
+"Dm7",
+"Db7",
+"Cmaj7"
+]
+}
+},
+{
+"id": "voice-leading",
+"term": "Voice Leading",
+"aliases": [],
+"category": "harmony",
+"definition": "Moving each note of one chord to the nearest note of the next chord, so the parts flow smoothly.",
+"why": "Good voice leading makes chord changes sound connected and singable instead of jumpy, and it's easier on your hands.",
+"try": "Play C then F. Instead of moving your whole hand, keep the shared C and move the other two notes up by step.",
+"related": [
+"voicing",
+"inversion",
+"counterpoint"
+],
+"demo": {
+"progression": [
+"C",
+"F/C",
+"G/B",
+"C"
+]
+}
+},
+{
+"id": "leading-tone",
+"term": "Leading Tone",
+"aliases": [
+"leading note",
+"7th degree"
+],
+"category": "harmony",
+"definition": "The 7th note of a major scale, a half step below home, that pulls strongly up to the tonic — B in C major.",
+"why": "That pull is the heart of resolution in melody and harmony. Singers and string players often place it a hair high to sharpen the pull.",
+"try": "Play a C major scale and stop on B. Notice how hard it is to leave it hanging — then let it resolve to C.",
+"related": [
+"tonic",
+"dominant",
+"half-step"
+],
+"demo": {
+"notes": [
+"B4",
+"C5"
+]
+}
+},
+{
+"id": "subdominant",
+"term": "Subdominant",
+"aliases": [
+"IV chord",
+"four chord"
+],
+"category": "harmony",
+"definition": "The 4th degree of a key and the chord built on it — F in C major.",
+"why": "With I and V it's one of the three pillars of countless songs; moving to IV feels like stepping away from home.",
+"try": "Play C, F, C. That \"Amen\" sound is the IV going back to I — the plagal cadence.",
+"related": [
+"dominant",
+"tonic",
+"cadence"
+],
+"demo": {
+"progression": [
+"C",
+"F",
+"C"
+]
+}
+},
+{
+"id": "counterpoint",
+"term": "Counterpoint",
+"aliases": [
+"contrapuntal"
+],
+"category": "harmony",
+"definition": "Two or more independent melodies played at the same time that fit together.",
+"why": "It trains you to hear lines instead of just chords, which makes bass lines, harmony vocals, and arrangements stronger.",
+"try": "Sing or play the melody of your song while tapping out the bass line in the other hand. Two lines, one piece of music.",
+"related": [
+"melody",
+"voice-leading",
+"harmony"
+],
+"demo": null
+},
+{
+"id": "motif",
+"term": "Motif",
+"aliases": [
+"motive",
+"musical idea"
+],
+"category": "melody",
+"definition": "A short, recognizable musical idea — a few notes or a rhythm — that a piece is built from.",
+"why": "Great melodies and solos repeat and develop a motif instead of throwing out new ideas every bar.",
+"try": "Take a 3- or 4-note idea from your song and play it four times, changing just one thing each time: rhythm, starting note, or dynamics.",
+"related": [
+"sequence",
+"hook",
+"improvisation"
+],
+"demo": null
+},
+{
+"id": "sequence",
+"term": "Sequence",
+"aliases": [
+"melodic sequence"
+],
+"category": "melody",
+"definition": "Repeating a musical idea starting on a different pitch, often step by step up or down.",
+"why": "Sequences make lines feel logical and easy to follow, and they're a fast way to build technique and solos.",
+"try": "Play C-D-E, then D-E-F, then E-F-G, and keep climbing the scale. That pattern is a sequence.",
+"related": [
+"motif",
+"scale",
+"improvisation"
+],
+"demo": {
+"notes": [
+"C4",
+"D4",
+"E4",
+"D4",
+"E4",
+"F4",
+"E4",
+"F4",
+"G4"
+]
+}
+},
+{
+"id": "call-and-response",
+"term": "Call and Response",
+"aliases": [
+"call & response"
+],
+"category": "melody",
+"definition": "One musician or group plays a phrase and another answers it.",
+"why": "It's the conversational heart of gospel, blues, and jazz — and a great way to practice listening while you play.",
+"try": "Sing or play a short phrase, then answer it with a phrase of the same length. Or answer each line of a recording.",
+"related": [
+"phrasing",
+"improvisation",
+"melody"
+],
+"demo": null
+},
+{
+"id": "improvisation",
+"term": "Improvisation",
+"aliases": [
+"improv",
+"improvise",
+"ad-lib",
+"solo"
+],
+"category": "melody",
+"definition": "Making up music on the spot, usually over a song's chords or groove.",
+"why": "Improvising turns what you know into your own voice. Even a few notes chosen in the moment count.",
+"try": "Over a two-chord vamp, play only three notes for a full minute. Small limits make better solos than endless options.",
+"related": [
+"lick",
+"chord-tones",
+"pentatonic",
+"vamp"
+],
+"demo": null
+},
+{
+"id": "lick",
+"term": "Lick",
+"aliases": [
+"licks"
+],
+"category": "melody",
+"definition": "A short, memorable musical phrase you can reuse in solos and fills.",
+"why": "Licks are the vocabulary of improvising; learning them from players you love is how you learn the language.",
+"try": "Learn one lick from a recording by ear, then play it in three different keys this week.",
+"related": [
+"improvisation",
+"transcription",
+"motif"
+],
+"demo": null
+},
+{
+"id": "chord-tones",
+"term": "Chord Tones",
+"aliases": [
+"chord tone"
+],
+"category": "melody",
+"definition": "The notes that make up the chord being played — the root, 3rd, 5th, and 7th.",
+"why": "Landing on chord tones makes a melody or solo sound connected to the harmony instead of wandering.",
+"try": "Over Dm7 to G7, play only chord tones — D, F, A, C then G, B, D, F. Slow and steady, one per beat.",
+"related": [
+"arpeggio",
+"target-notes",
+"guide-tones"
+],
+"demo": {
+"chord": "Dm7"
+}
+},
+{
+"id": "target-notes",
+"term": "Target Notes",
+"aliases": [
+"target note",
+"targeting"
+],
+"category": "melody",
+"definition": "Notes you aim to land on at a chord change, usually chord tones on a strong beat.",
+"why": "Targeting turns a stream of notes into a line that goes somewhere; it's how great soloists make the changes audible.",
+"try": "Choose the 3rd of each chord in your song as a target. Improvise freely, but land on that note on beat 1 of each new chord.",
+"related": [
+"chord-tones",
+"guide-tones",
+"chromatic-approach"
+],
+"demo": null
+},
+{
+"id": "guide-tones",
+"term": "Guide Tones",
+"aliases": [
+"guide tone",
+"3rds and 7ths"
+],
+"category": "melody",
+"definition": "The 3rd and 7th of each chord — the two notes that define whether it's major, minor, or dominant.",
+"why": "Guide tones outline the harmony with just two notes, so they're gold for comping, bass lines, and solos.",
+"try": "Through Dm7, G7, Cmaj7, play F-C, then F-B, then E-B. Each note moves by a half step or stays put.",
+"related": [
+"chord-tones",
+"two-five-one",
+"voice-leading"
+],
+"demo": {
+"progression": [
+"F4 C5",
+"F4 B4",
+"E4 B4"
+]
+}
+},
+{
+"id": "blue-note",
+"term": "Blue Note",
+"aliases": [
+"blue notes",
+"blues note"
+],
+"category": "melody",
+"definition": "A flattened 3rd, 5th, or 7th played against a major key, often bent or slid into, that gives blues its cry.",
+"why": "Blue notes are the soul in blues, jazz, rock, and gospel — the expressive bend between major and minor.",
+"try": "Over a C chord, play Eb sliding up to E. That rub between minor and major is the blue note.",
+"related": [
+"blues-scale",
+"bend",
+"twelve-bar-blues"
+],
+"demo": {
+"notes": [
+"Eb4",
+"E4"
+]
+}
+},
+{
+"id": "pentatonic",
+"term": "Pentatonic Scale",
+"aliases": [
+"pentatonic",
+"major pentatonic",
+"minor pentatonic"
+],
+"category": "melody",
+"definition": "A five-note scale — C, D, E, G, A for C major pentatonic — with no half steps between neighboring notes.",
+"why": "It's nearly impossible to play a \"wrong\" note with it, which is why it's the go-to scale for first solos in every style.",
+"try": "Play C major pentatonic up and down, then improvise with it over a C chord. Start the same notes on A and you have A minor pentatonic.",
+"related": [
+"scale",
+"blues-scale",
+"improvisation"
+],
+"demo": {
+"notes": [
+"C4",
+"D4",
+"E4",
+"G4",
+"A4",
+"C5"
+]
+}
+},
+{
+"id": "blues-scale",
+"term": "Blues Scale",
+"aliases": [
+"blues scale"
+],
+"category": "melody",
+"definition": "A minor pentatonic scale with one extra note, the flat 5th — in C: C, Eb, F, F#, G, Bb.",
+"why": "That extra note is the gritty \"blue\" color that defines blues and rock solos.",
+"try": "Play the C blues scale slowly, leaning on the F# as a passing note into G. Then use it over a 12-bar blues.",
+"related": [
+"pentatonic",
+"blue-note",
+"twelve-bar-blues"
+],
+"demo": {
+"notes": [
+"C4",
+"Eb4",
+"F4",
+"F#4",
+"G4",
+"Bb4",
+"C5"
+]
+}
+},
+{
+"id": "chromatic-approach",
+"term": "Chromatic Approach",
+"aliases": [
+"approach note",
+"approach tone",
+"chromatic approach note"
+],
+"category": "melody",
+"definition": "Leading into a target note from a half step above or below.",
+"why": "It's a tiny move that makes lines sound polished and jazzy, and it's a bassist's best friend in walking lines.",
+"try": "Pick a chord tone and approach it from a half step below every time it comes up. B to C, F# to G — slide right into it.",
+"related": [
+"chromatic",
+"target-notes",
+"half-step"
+],
+"demo": {
+"notes": [
+"B3",
+"C4",
+"F#4",
+"G4"
+]
+}
+},
+{
+"id": "tacet",
+"term": "Tacet",
+"aliases": [],
+"category": "general",
+"definition": "Written in a part to mean you don't play in that section or song.",
+"why": "Knowing exactly when you're out matters as much as knowing when you're in. Tacet is also a gift: space for others.",
+"try": "Mark tacet spots in your chart and count the bars anyway so your next entrance is confident.",
+"related": [
+"rest",
+"tutti",
+"cue"
+],
+"demo": null
+},
+{
+"id": "tutti",
+"term": "Tutti",
+"aliases": [
+"all",
+"everyone"
+],
+"category": "general",
+"definition": "Italian for \"all\" — everyone plays or sings together.",
+"why": "It marks the full-band moments, usually after a solo or a quiet section, so the whole group can land together.",
+"try": "Before a tutti entrance, watch the leader and breathe together as a group. Unified breath makes a unified entrance.",
+"related": [
+"tacet",
+"divisi",
+"balance"
+],
+"demo": null
+},
+{
+"id": "divisi",
+"term": "Divisi",
+"aliases": [
+"div.",
+"divided"
+],
+"category": "general",
+"definition": "Means a section splits into separate parts — for example, sopranos or violins dividing onto two notes.",
+"why": "It creates richer harmony from within one section, but only works if each person knows exactly which part is theirs.",
+"try": "When you see div., agree on who takes the top note and who the bottom. Look for unis. to see where you join back together.",
+"related": [
+"unison",
+"tutti",
+"blend"
+],
+"demo": null
+},
+{
+"id": "cue",
+"term": "Cue",
+"aliases": [
+"cue notes",
+"cueing"
+],
+"category": "general",
+"definition": "A signal from the leader — a nod, look, or gesture — telling someone when to come in or change, also small \"cue notes\" in a part that show what someone else is playing.",
+"why": "Cues hold a live band together through endings, repeats, and surprises. Giving clear cues is a core leadership skill.",
+"try": "Practice your entrance after a long rest by watching a video of the leader's gesture, or by having a friend nod you in.",
+"related": [
+"count-in",
+"cut-off",
+"tacet"
+],
+"demo": null
+},
+{
+"id": "cut-off",
+"term": "Cut-off",
+"aliases": [
+"cutoff",
+"release"
+],
+"category": "general",
+"definition": "The leader's gesture to end a note together, often a small circle or closing hand.",
+"why": "A clean, unified cut-off is one of the clearest signs of a well-rehearsed group.",
+"try": "Hold a note and stop it exactly when a friend or recording cuts off. Release on a beat, not just whenever your breath runs out.",
+"related": [
+"fermata",
+"cue",
+"outro"
+],
+"demo": null
+},
+{
+"id": "count-in",
+"term": "Count-in",
+"aliases": [
+"count off",
+"count-off"
+],
+"category": "general",
+"definition": "Counting out loud before a song starts to set the tempo and feel for everyone.",
+"why": "A clear count-in is the difference between a confident start and a train wreck. The tempo is decided in that moment.",
+"try": "Count \"1, 2, 1-2-3-4\" out loud with the metronome before every run-through. Make the count match the feel of the song.",
+"related": [
+"tempo",
+"metronome",
+"intro"
+],
+"demo": {
+"tempo": 100
+}
+},
+{
+"id": "intonation",
+"term": "Intonation",
+"aliases": [
+"playing in tune",
+"singing in tune"
+],
+"category": "general",
+"definition": "How accurately you play or sing in tune, note by note.",
+"why": "Intonation is never \"set and forget\" for voice, strings, and horns — it's adjusted constantly by ear.",
+"try": "Play a slow scale over a drone and stop on each note. Adjust until it sounds smooth and steady, then check the tuner.",
+"related": [
+"tuner",
+"drone",
+"pitch",
+"blend"
+],
+"demo": null
+},
+{
+"id": "blend",
+"term": "Blend",
+"aliases": [
+"blending"
+],
+"category": "general",
+"definition": "When voices or instruments sound like one unified sound rather than separate players.",
+"why": "Blend is what makes a choir or horn section sound rich and professional.",
+"try": "In a group, sing or play a unison note and match the vowel, tone, and volume of the person next to you until you disappear into the sound.",
+"related": [
+"balance",
+"intonation",
+"tone"
+],
+"demo": null
+},
+{
+"id": "balance",
+"term": "Balance",
+"aliases": [],
+"category": "general",
+"definition": "The volume relationship between the parts, so the most important line can be heard.",
+"why": "A great band balances itself: melody on top, groove underneath, nobody drowning anyone out.",
+"try": "Record a rehearsal on your phone and listen back. Can you hear the melody clearly? If not, who should come down?",
+"related": [
+"blend",
+"dynamics",
+"tutti"
+],
+"demo": null
+},
+{
+"id": "setlist",
+"term": "Setlist",
+"aliases": [
+"set list"
+],
+"category": "general",
+"definition": "The ordered list of songs for a performance.",
+"why": "A good setlist manages energy, keys, and transitions — it's how a show feels like a journey instead of a playlist.",
+"try": "Run your setlist in order, practicing just the transitions: the last 8 bars of one song straight into the count-in of the next.",
+"related": [
+"lead-sheet",
+"count-in",
+"transpose"
+],
+"demo": null
+},
+{
+"id": "lead-sheet",
+"term": "Lead Sheet (Chart)",
+"aliases": [
+"chart",
+"lead sheet",
+"chord chart"
+],
+"category": "general",
+"definition": "A one-page sheet with the melody, lyrics, and chord symbols — what most bands read from.",
+"why": "Lead sheets give you the essentials and leave room for each player to make their own part.",
+"try": "Take a song you know and write a quick chart: chord symbols over bar lines, section names, and the road map (repeats, D.S., coda).",
+"related": [
+"nashville-number-system",
+"progression",
+"setlist"
+],
+"demo": null
+},
+{
+"id": "nashville-number-system",
+"term": "Nashville Number System",
+"aliases": [
+"number system",
+"nashville numbers",
+"numbers"
+],
+"category": "general",
+"definition": "A way to write chords as numbers from the key's scale — 1, 4, 5, 6m — instead of letter names.",
+"why": "It lets a band change key on the spot without rewriting a chart, and it's the standard in Nashville and gospel studios.",
+"try": "Write your song's chords as numbers. In G: G is 1, C is 4, D is 5, Em is 6m. Now play it in A using the same numbers.",
+"related": [
+"lead-sheet",
+"transpose",
+"key"
+],
+"demo": null
+},
+{
+"id": "transcription",
+"term": "Transcription",
+"aliases": [
+"transcribe",
+"transcribing"
+],
+"category": "general",
+"definition": "Learning music by ear from a recording, and often writing it down.",
+"why": "It's the fastest way to absorb a player's style, phrasing, and feel. Jazz and gospel musicians call it the real teacher.",
+"try": "Pick a 4-bar phrase from a recording and learn it by ear, note by note. Loop it slowly and sing it before you play it.",
+"related": [
+"ear-training",
+"lick",
+"slow-practice"
+],
+"demo": null
+},
+{
+"id": "sight-reading",
+"term": "Sight-Reading",
+"aliases": [
+"sight reading",
+"sight-read"
+],
+"category": "general",
+"definition": "Playing or singing written music you've never seen before, right away.",
+"why": "Good sight-reading saves rehearsal time and opens doors to sessions, choirs, and pit gigs.",
+"try": "Read one short, easy piece every day at a slow, steady tempo. Keep going through mistakes — don't stop to fix.",
+"related": [
+"staff",
+"clef",
+"key-signature"
+],
+"demo": null
+},
+{
+"id": "comping",
+"term": "Comping",
+"aliases": [
+"comp",
+"accompaniment"
+],
+"category": "general",
+"definition": "Playing chords to support a singer or soloist, often in a rhythmic, conversational way.",
+"why": "Good comping makes the soloist sound better. It's about listening and leaving space, not playing every chord on every beat.",
+"try": "Over a ii-V-I, play short chords only on the \"and\" of 2 and on beat 4. Leave the rest as space and listen.",
+"related": [
+"voicing",
+"guide-tones",
+"groove"
+],
+"demo": null
+},
+{
+"id": "pizzicato-arco",
+"term": "Pizzicato / Arco",
+"aliases": [
+"pizzicato",
+"pizz.",
+"arco"
+],
+"category": "expression",
+"definition": "Pizzicato means pluck the strings with your fingers; arco means go back to using the bow.",
+"why": "It's a quick, dramatic change of color for violin, viola, cello, and upright bass.",
+"try": "Play a phrase arco, then the same phrase pizz. Practice the fast hand change so you're ready in time.",
+"related": [
+"articulation",
+"tone",
+"double-stop"
+],
+"demo": null
+},
+{
+"id": "double-stop",
+"term": "Double Stop",
+"aliases": [
+"double stops"
+],
+"category": "expression",
+"definition": "Playing two strings at the same time on a bowed or fretted instrument.",
+"why": "It gives a single string player harmony and power — from fiddle tunes to rock riffs.",
+"try": "Violinists: bow two open strings evenly. Guitarists and bassists: play two neighboring strings together and listen for both notes.",
+"related": [
+"interval",
+"harmony",
+"pizzicato-arco"
+],
+"demo": null
+},
+{
+"id": "bend",
+"term": "Bend",
+"aliases": [
+"string bend",
+"bending"
+],
+"category": "expression",
+"definition": "Pushing a string sideways (or using breath or embouchure) to raise a note's pitch smoothly.",
+"why": "Bends give guitar, bass, and sax a vocal, crying quality. They must land in tune.",
+"try": "Guitarists: play the target note one fret higher, then bend up to match it by ear. Use a tuner to check.",
+"related": [
+"blue-note",
+"glissando",
+"vibrato"
+],
+"demo": null
+},
+{
+"id": "glissando",
+"term": "Glissando (Slide)",
+"aliases": [
+"slide",
+"gliss",
+"gliss.",
+"portamento"
+],
+"category": "expression",
+"definition": "A slide from one note to another, sweeping through the pitches in between.",
+"why": "Slides add drama, swagger, and vocal-like expression on nearly every instrument.",
+"try": "Guitar or bass: slide from the 5th fret to the 7th with the same finger. Piano: sweep a fingernail up the white keys.",
+"related": [
+"bend",
+"legato",
+"melisma"
+],
+"demo": null
+},
+{
+"id": "hammer-on-pull-off",
+"term": "Hammer-on / Pull-off",
+"aliases": [
+"hammer-on",
+"pull-off",
+"hammer on",
+"pull off",
+"legato technique"
+],
+"category": "expression",
+"definition": "On a fretted instrument, sounding a note by tapping a finger onto the string (hammer-on) or flicking it off (pull-off) without picking.",
+"why": "They make fast lines smoother and less tiring, giving a flowing, connected sound.",
+"try": "Pick the 5th fret, hammer onto the 7th, then pull off back to the 5th. Make all three notes the same volume.",
+"related": [
+"legato",
+"slur",
+"articulation"
+],
+"demo": null
+},
+{
+"id": "palm-mute",
+"term": "Palm Mute",
+"aliases": [
+"palm muting",
+"p.m."
+],
+"category": "expression",
+"definition": "Resting the side of your picking hand lightly on the strings near the bridge to get a short, chunky sound.",
+"why": "It's the tight, punchy chug of rock guitar, and a warm, thumpy tone on bass.",
+"try": "Play eighth notes on the low E string, resting your palm just at the bridge. Slide it forward until the note thuds, not rings.",
+"related": [
+"staccato",
+"tone",
+"groove"
+],
+"demo": null
+},
+{
+"id": "sustain-pedal",
+"term": "Sustain Pedal",
+"aliases": [
+"damper pedal",
+"pedal",
+"right pedal"
+],
+"category": "general",
+"definition": "The right-hand piano pedal that lets notes keep ringing after you let go of the keys.",
+"why": "It adds warmth and connection, but too much pedal blurs harmony. Clean pedaling is a pro skill.",
+"try": "Play a chord, press the pedal just after, then change chords and lift-and-press the pedal again right after the new chord sounds.",
+"related": [
+"legato",
+"voicing",
+"phrasing"
+],
+"demo": null
+},
+{
+"id": "tremolo",
+"term": "Tremolo",
+"aliases": [
+"tremolo picking",
+"trem."
+],
+"category": "expression",
+"definition": "Rapidly repeating a single note, or quickly alternating between two notes.",
+"why": "Tremolo adds shimmer and intensity — strings in a film score, a surf guitar line, a mandolin melody.",
+"try": "Strings: play fast, short bow strokes near the tip. Guitar: pick one note as fast as you can while staying even.",
+"related": [
+"vibrato",
+"dynamics",
+"articulation"
+],
+"demo": null
+},
+{
+"id": "harmonics",
+"term": "Harmonics",
+"aliases": [
+"harmonic",
+"natural harmonics",
+"overtones"
+],
+"category": "expression",
+"definition": "Bell-like tones produced by lightly touching a string at certain points, such as the 12th fret, instead of pressing it down.",
+"why": "They add sparkle to guitar, bass, and violin parts, and they're a handy way to check tuning.",
+"try": "Touch a string directly above the 12th fret (don't press) and pluck. Lift your finger right after for a clear bell tone.",
+"related": [
+"tone",
+"octave",
+"tuner"
+],
+"demo": null
+},
+{
+"id": "embouchure",
+"term": "Embouchure",
+"aliases": [],
+"category": "general",
+"definition": "The shape and muscle use of your lips and mouth on a wind instrument's mouthpiece or reed.",
+"why": "Embouchure controls tone, pitch, and endurance. A stable embouchure is the foundation of every good sax sound.",
+"try": "On sax, play long tones while watching a mirror. Keep the corners of your mouth firm and your chin flat.",
+"related": [
+"breath-support",
+"tonguing",
+"tone"
+],
+"demo": null
+},
+{
+"id": "tonguing",
+"term": "Tonguing",
+"aliases": [
+"articulation tonguing",
+"tongue"
+],
+"category": "general",
+"definition": "Starting notes on a wind instrument by touching the tongue lightly to the reed or mouthpiece, as if saying \"tah\" or \"dah.\"",
+"why": "It controls how notes begin — crisp, soft, or smooth — and it's key to clean fast passages.",
+"try": "Play four quarter notes on one pitch, tonguing \"dah\" lightly while keeping the air steady between notes.",
+"related": [
+"articulation",
+"embouchure",
+"staccato"
+],
+"demo": null
+},
+{
+"id": "deliberate-practice",
+"term": "Deliberate Practice",
+"aliases": [],
+"category": "general",
+"definition": "Focused practice aimed at one specific weakness, with a clear goal and quick feedback.",
+"why": "It's what separates real progress from just playing through songs you already know.",
+"try": "Pick one tricky bar, set a goal (\"clean at 80 BPM\"), and spend 5 minutes on only that.",
+"related": [
+"slow-practice",
+"chunking",
+"metronome"
+],
+"demo": null
+},
+{
+"id": "slow-practice",
+"term": "Slow Practice",
+"aliases": [
+"practice slowly"
+],
+"category": "general",
+"definition": "Practicing a passage much slower than performance tempo so every note is clean and relaxed.",
+"why": "Your hands learn exactly what you repeat. Slow and correct builds speed; fast and sloppy builds mistakes.",
+"try": "Find a tempo where you can play the passage perfectly three times in a row, then raise the metronome by a few BPM.",
+"related": [
+"deliberate-practice",
+"metronome",
+"muscle-memory"
+],
+"demo": {
+"tempo": 60
+}
+},
+{
+"id": "chunking",
+"term": "Chunking",
+"aliases": [
+"chunk"
+],
+"category": "general",
+"definition": "Breaking a piece into small sections and mastering them one at a time.",
+"why": "Small chunks are easier to remember and perfect, then they connect into the whole.",
+"try": "Split your song into 2- or 4-bar chunks. Master one, then the next, then link them by playing the end of one into the start of the next.",
+"related": [
+"deliberate-practice",
+"slow-practice",
+"phrasing"
+],
+"demo": null
+},
+{
+"id": "muscle-memory",
+"term": "Muscle Memory",
+"aliases": [
+"motor memory"
+],
+"category": "general",
+"definition": "When a movement becomes automatic through repetition, so you can play it without thinking about each step.",
+"why": "It frees your mind for expression and listening. It's really your brain learning, which is why careful repetition matters.",
+"try": "Play a tricky passage slowly and correctly ten times. Come back tomorrow and notice how much easier it feels.",
+"related": [
+"slow-practice",
+"chunking",
+"warm-up"
+],
+"demo": null
+},
+{
+"id": "warm-up",
+"term": "Warm-up",
+"aliases": [
+"warmup",
+"warming up"
+],
+"category": "general",
+"definition": "Easy exercises at the start of practice that get your body, breath, and ears ready.",
+"why": "Warm-ups prevent strain and get you sounding your best faster, especially for voice and wind players.",
+"try": "Spend 5 minutes before practice on long tones, slow scales, or lip trills. Start easy and gradually widen your range.",
+"related": [
+"breath-support",
+"scale",
+"muscle-memory"
+],
+"demo": null
+}
+]

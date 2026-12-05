@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maestro&#8217;s Glossary · TeeTimeMusic</title>
+<meta name="description" content="Music terms in plain language, with why each one matters, something to try, and examples you can hear.">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080c">
+<link rel="stylesheet" href="site.css?v=20261205">
+<style>
+  .search { width: 100%; padding: 14px 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font-size: 17px; }
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0 4px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips button { border: 1px solid var(--line); background: var(--surface); color: var(--muted); border-radius: 999px; padding: 8px 14px; font-size: 14px; white-space: nowrap; cursor: pointer; min-height: 36px; }
+  .chips button[aria-pressed="true"] { background: rgba(142,108,255,.25); color: #c9bbff; border-color: rgba(142,108,255,.6); }
+  #list .term { margin-top: 14px; scroll-margin-top: 16px; }
+  #count { color: var(--muted); font-size: 14px; margin: 8px 4px 0; }
+  .term:target { border-color: #40c8e0; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></symbol>
+  <symbol id="i-apps" viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path fill="currentColor" d="M9 3v11.6A3.5 3.5 0 1 0 11 18V8h8V3z"/></symbol>
+  <symbol id="i-watch" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v14H3zm7 3v8l6-4z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v14H3zm2 2v.5l7 4.5 7-4.5V7l-7 4.5z"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="currentColor" d="M21 7a5 5 0 0 1-6.6 4.7l-8 8a2 2 0 0 1-2.8-2.8l8-8A5 5 0 0 1 17.3 2.3L14 5.6l.6 3.8 3.8.6 3.3-3.3c.2.4.3.9.3 1.3z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zm8 0h4v16h-4z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="currentColor" d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6 10.6 12 5 6.4z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h11a3 3 0 0 1 3 3v15H7a2 2 0 0 1-2-2zm2 14v2h10v-2z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h2v11H5V10zm2 0h6V7a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="i-metro" viewBox="0 0 24 24"><path fill="currentColor" d="M9.5 2h5l4.5 20H5zm1.6 2L7.6 20h8.8l-1.5-6.6-3.9 3.9-1-1 4.5-4.5L13 4z"/></symbol>
+  <symbol id="i-tuner" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4a10 10 0 0 1 10 10h-2a8 8 0 0 0-16 0H2A10 10 0 0 1 12 4zm-1 4h2v8h-2zM11 18h2v2h-2z"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" d="M4 18v-5a7 7 0 0 1 6-7v3a4 4 0 0 0-3 4h3v5zm10 0v-5a7 7 0 0 1 6-7v3a4 4 0 0 0-3 4h3v5z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h2v18H5zm3 1h11l-3 4 3 4H8z"/></symbol>
+</svg>
+
+<div class="wrap">
+  <div class="topbar">
+    <a class="glassbtn" href="index.html" aria-label="TeeTimeMusic home"><span class="mark" aria-hidden="true">T</span></a>
+    <button class="glassbtn" id="toolsBtn" aria-label="Open tools" aria-expanded="false" aria-controls="drawer"><svg aria-hidden="true"><use href="#i-wrench"/></svg></button>
+  </div>
+  <h1 class="title">Maestro&#8217;s Glossary</h1>
+  <p style="color:var(--muted);margin:-6px 0 16px">The words musicians use, in plain language: what each one means, why it matters, and something to try. Press &#9654; to hear an example. From the Daily Maestro app.</p>
+  <label for="q" class="sr">Search terms</label>
+  <input id="q" class="search" type="search" placeholder="Search terms" autocomplete="off">
+  <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+  <p id="count" aria-live="polite"></p>
+  <div id="list"></div>
+  <footer>&copy; 2026 TeeTimeMusic LLC</footer>
+</div>
+<nav class="tabbar" aria-label="Sections">
+  <a href="index.html#top"><svg aria-hidden="true"><use href="#i-home"/></svg>Home</a>
+  <a href="index.html#apps"><svg aria-hidden="true"><use href="#i-apps"/></svg>Apps</a>
+  <a href="index.html#music"><svg aria-hidden="true"><use href="#i-music"/></svg>Music</a>
+  <a href="index.html#practice" class="on"><svg aria-hidden="true"><use href="#i-metro"/></svg>Practice</a>
+  <a href="index.html#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg>Contact</a>
+</nav>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Tools" aria-hidden="true">
+  <header><h2>Tools</h2><button class="glassbtn" id="closeBtn" aria-label="Close tools"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
+  <h3>Practice</h3>
+  <div class="tools">
+    <a href="tools.html#metronome"><span class="ic" style="background:#ff7a59"><svg aria-hidden="true"><use href="#i-metro"/></svg></span>Metronome</a>
+    <a href="tools.html#tuner"><span class="ic" style="background:#30d158"><svg aria-hidden="true"><use href="#i-tuner"/></svg></span>Tuner</a>
+    <a href="glossary.html"><span class="ic" style="background:#8e6cff"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Maestro&#8217;s Glossary</a>
+    <a href="index.html#practice" data-close><span class="ic" style="background:#ff4f9a"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>Monthly challenge</a>
+  </div>
+  <h3>Listen &amp; watch</h3>
+  <div class="tools">
+    <a href="index.html#music" data-close><span class="ic" style="background:#ff4f9a"><svg aria-hidden="true"><use href="#i-music"/></svg></span>Song previews</a>
+    <a href="index.html#watch" data-close><span class="ic" style="background:#ff3b30"><svg aria-hidden="true"><use href="#i-watch"/></svg></span>YouTube</a>
+    <a href="https://open.spotify.com/artist/6BVcOOcvfREKb3u8ylHEZp"><span class="ic" style="background:#1db954"><svg aria-hidden="true"><use href="#i-music"/></svg></span>Spotify</a>
+    <a href="index.html#support" data-close><span class="ic" style="background:#ffb547"><svg aria-hidden="true"><use href="#i-heart"/></svg></span>Support indie music</a>
+  </div>
+  <h3>Read &amp; get inspired</h3>
+  <div class="tools">
+    <a href="index.html#today" data-close><span class="ic" style="background:#ffb547"><svg aria-hidden="true"><use href="#i-quote"/></svg></span>Daily inspiration</a>
+    <a href="index.html#book" data-close><span class="ic" style="background:#40c8e0"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Book of the month</a>
+  </div>
+  <h3>Apps</h3>
+  <div class="tools">
+    <a href="https://apps.apple.com/app/id6819912638"><span class="ic" style="background:#ffb547"><svg aria-hidden="true"><use href="#i-apps"/></svg></span>Fret Recall</a>
+    <a href="index.html#apps" data-close><span class="ic" style="background:#0a84ff"><svg aria-hidden="true"><use href="#i-apps"/></svg></span>Daily Maestro</a>
+  </div>
+  <h3>Get in touch</h3>
+  <div class="tools">
+    <a href="mailto:tee@teetimemusic.com"><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Email Tee</a>
+    <a href="https://dailymaestro.net/privacy.html"><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>Privacy</a>
+  </div>
+</aside>
+<script src="common.js?v=20261205"></script>
+<script src="glossary.js?v=20261205"></script>
+<script>
+  const TINT = { foundations: '#0a84ff', vocalTechnique: '#ff4f9a', dynamics: '#ff7a59', expression: '#8e6cff', tempo: '#ffb547', rhythm: '#30d158', harmony: '#40c8e0', melody: '#ff4f9a', form: '#8e6cff', general: '#a1a1aa' };
+  loadGlossary().then(({ all, byId }) => {
+    const list = document.getElementById('list'), q = document.getElementById('q'), chips = document.getElementById('chips'), count = document.getElementById('count');
+    q.placeholder = 'Search ' + all.length + ' terms';
+    let cat = '';
+    chips.innerHTML = [['', 'All'], ...Object.entries(CATS)].map(([k, v]) => '<button data-k="' + k + '" aria-pressed="' + (k === '') + '">' + v + '</button>').join('');
+    chips.onclick = e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.k;
+      chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); };
+    function render() {
+      const s = q.value.trim().toLowerCase();
+      const hits = all.filter(t => (!cat || t.category === cat) && (!s || [t.term, t.definition, ...t.aliases].join(' ').toLowerCase().includes(s)))
+                      .sort((a, b) => a.term.localeCompare(b.term));
+      list.innerHTML = hits.map(t => cardHTML(t, byId, '').replace('class="term card"', 'class="term card" style="--tint:' + TINT[t.category] + '"')).join('');
+      count.textContent = hits.length + (hits.length === 1 ? ' term' : ' terms');
+    }
+    q.oninput = render; render(); wireHear(list, byId);
+    if (location.hash) setTimeout(() => document.querySelector(location.hash)?.scrollIntoView(), 50);
+    addEventListener('hashchange', () => { q.value = ''; cat = ''; chips.querySelectorAll('button').forEach((x, i) => x.setAttribute('aria-pressed', String(i === 0))); render(); document.querySelector(location.hash)?.scrollIntoView(); });
+  });
+</script>
+</body>
+</html>

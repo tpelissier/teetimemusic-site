@@ -33,12 +33,12 @@ function playDemo(d) {
   else if (d.tempo) { const sp = 60 / d.tempo; for (let i = 0; i < 8; i++) click(t0 + i * sp, i % 4 === 0); }
 }
 function demoLabel(d) { return d.tempo ? `Hear ${d.tempo} BPM` : 'Hear it'; }
-function esc(s) { return (s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 function cardHTML(t, byId, linkBase) {
-  const rel = t.related.map(id => byId[id] ? `<a href="${linkBase}#${id}">${esc(byId[id].term)}</a>` : '').filter(Boolean).join(' · ');
-  return `<article class="term card" id="${t.id}">
-    <div class="termhead"><div><span class="cat">${CATS[t.category]}</span><h3>${esc(t.term)}</h3></div>
-    ${t.demo ? `<button class="hear" data-id="${t.id}" aria-label="${demoLabel(t.demo)}: ${esc(t.term)}">▶ ${demoLabel(t.demo)}</button>` : ''}</div>
+  const rel = t.related.map(id => byId[id] ? `<a href="${linkBase}#${esc(id)}">${esc(byId[id].term)}</a>` : '').filter(Boolean).join(' · ');
+  return `<article class="term card" id="${esc(t.id)}">
+    <div class="termhead"><div><span class="cat">${esc(CATS[t.category] || '')}</span><h3>${esc(t.term)}</h3></div>
+    ${t.demo ? `<button class="hear" data-id="${esc(t.id)}" aria-label="${esc(demoLabel(t.demo))}: ${esc(t.term)}">▶ ${demoLabel(t.demo)}</button>` : ''}</div>
     <p class="def">${esc(t.definition)}</p>
     ${t.why ? `<p><b>Why it matters.</b> ${esc(t.why)}</p>` : ''}
     ${t.try ? `<p class="try"><b>Try this.</b> ${esc(t.try)}</p>` : ''}
@@ -47,3 +47,5 @@ function cardHTML(t, byId, linkBase) {
 async function loadGlossary() { const r = await fetch('data/glossary.json?v=20261205'); const all = await r.json(); const byId = {}; all.forEach(t => byId[t.id] = t); return { all, byId }; }
 function wireHear(root, byId) { root.addEventListener('click', e => { const b = e.target.closest('.hear'); if (b) playDemo(byId[b.dataset.id].demo); }); }
 function termOfDay(all) { const d = new Date(); const n = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); return all[n % all.length]; }
+
+function byHash() { try { return document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return null; } }

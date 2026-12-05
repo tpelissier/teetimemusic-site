@@ -65,4 +65,4 @@ $('tStart').onclick = async () => {
     src.connect(analyser); $('tStart').textContent = 'Stop tuner'; $('cents').textContent = 'Listening…'; loop();
   } catch (e) { $('cents').textContent = 'Microphone access was not allowed.'; stream = null; }
 };
-if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+if (location.hash) { let el = null; try { el = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch {} el?.scrollIntoView(); }

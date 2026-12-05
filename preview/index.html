@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site.css?v=20261205g">
+<link rel="stylesheet" href="site.css?v=20261205h">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","@id":"https://teetimemusic.com/#org","name":"TeeTimeMusic LLC","url":"https://teetimemusic.com/","logo":"https://teetimemusic.com/apple-touch-icon.png",
@@ -55,7 +55,6 @@
   <symbol id="s-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
   <symbol id="s-spotify" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></symbol>
   <symbol id="i-pedal" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2.5 6.5a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zm4.75 0a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zm4.75 0a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zM5 8v1.5h14V8z"/></symbol>
-  <symbol id="i-pedal" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2.5 6.5a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zm4.75 0a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zm4.75 0a1.75 1.75 0 1 0 3.5 0 1.75 1.75 0 0 0-3.5 0zM5 8v1.5h14V8z"/></symbol>
 </svg>
 
 <div class="wrap" id="top">
@@ -82,29 +81,12 @@
       <a class="tile" href="#music"><small>Newest single</small><strong>Make Lemonade</strong></a>
       <a class="tile" href="tools.html"><small>Free to use</small><strong>Metronome &amp; tuner</strong></a>
     </div>
-    <div class="foot">Made by a musician, for the hours you put in on your instrument.</div>
+    <figure class="herodaily">
+      <svg class="qmark" aria-hidden="true"><use href="#i-quote"/></svg>
+      <figcaption class="kicker">Today&#8217;s inspiration &middot; <span id="todayDate"></span></figcaption>
+      <blockquote id="quoteText"></blockquote><cite id="quoteBy"></cite>
+    </figure>
   </div>
-
-  <section id="today" aria-labelledby="today-h">
-    <div class="sechead"><h2 id="today-h">Today</h2><span id="todayDate"></span></div>
-    <div class="grid2">
-      <div class="stack">
-      <div class="card quote" style="--tint:#ffb547">
-        <svg class="qmark" aria-hidden="true"><use href="#i-quote"/></svg>
-        <div class="kicker">Daily inspiration</div>
-        <blockquote id="quoteText"></blockquote>
-        <cite id="quoteBy"></cite>
-      </div>
-      <div class="card gear" id="gear" style="--tint:#30d158">
-        <div class="gearhead"><span class="gearic" aria-hidden="true"><svg><use href="#i-pedal"/></svg></span><div><div class="kicker">Gear of the month &middot; <span id="gearMonth"></span></div><h3>Sonicake Pocket Control</h3></div></div>
-        <p>A tiny wireless foot controller with four switches. I use it to start, pause and skip through my practice routine without taking my hands off the bass.</p>
-        <div class="btnrow"><a class="pill solid" id="gearBuy" href="#" rel="sponsored noopener">See it on Amazon</a></div>
-        <p class="fine">Affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
-      </div>
-      </div>
-      <div id="tod" style="display:contents"></div>
-    </div>
-  </section>
 
   <section id="apps" aria-labelledby="apps-h">
     <div class="sechead"><h2 id="apps-h">Apps</h2><span>iPhone &amp; iPad</span></div>
@@ -202,35 +184,46 @@
         <div class="days" id="chDays" role="group" aria-label="Days you practiced"></div>
         <p class="fine" id="chCount"></p>
       </div>
-      <div class="card" style="--tint:#30d158">
-        <div class="kicker">Free practice tools</div>
-        <h3 style="margin:4px 0 4px;font-size:22px">Metronome, tuner and glossary</h3>
-        <p style="margin:0 0 14px;color:var(--muted)">Right in your browser, nothing to install. The tuner listens on your device only; no sound is sent anywhere.</p>
-        <div class="btnrow">
-          <a class="pill solid" href="tools.html#metronome">Metronome</a>
-          <a class="pill soft" href="tools.html#tuner">Tuner</a>
-          <a class="pill soft" href="glossary.html" style="--tint:#8e6cff">Maestro&#8217;s Glossary</a>
-        </div>
+      <div id="tod" style="display:contents"></div>
+    </div>
+    <div class="card toolstrip" style="--tint:#30d158">
+      <div><div class="kicker">Free practice tools</div><p>In your browser, nothing to install. The tuner listens on your device only.</p></div>
+      <div class="btnrow">
+        <a class="pill solid" href="tools.html#metronome">Metronome</a>
+        <a class="pill soft" href="tools.html#tuner">Tuner</a>
+        <a class="pill soft" href="glossary.html">Maestro&#8217;s Glossary</a>
       </div>
     </div>
   </section>
 
-  <section id="book" aria-labelledby="book-h">
-    <div class="sechead"><h2 id="book-h">Book of the month</h2><span id="bookMonth"></span></div>
-    <div class="card" style="--tint:#40c8e0">
-      <div class="book">
-        <img class="cover-img" src="https://covers.openlibrary.org/b/id/795100-L.jpg" alt="Cover of Effortless Mastery by Kenny Werner" width="120" height="185" loading="lazy">
-        <div>
-          <div class="kicker">Musicianship</div>
-          <h3>Effortless Mastery</h3>
-          <p>Kenny Werner, a jazz pianist and teacher, on getting out of your own way: playing from calm instead of fear, practicing so that what you know becomes natural, and letting go of the need to sound impressive. A book many players say changed how they practice.</p>
-          <div class="btnrow">
-            <a class="pill solid" id="bookBuy" href="#" rel="sponsored noopener">Get it on Amazon</a>
-            <a class="pill soft" href="https://www.audible.com/pd/Effortless-Mastery-Audiobook/B09D582N3C" rel="noopener">Hear a sample on Audible</a>
-          </div>
-          <p class="fine">The Amazon button is an affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
+  <section id="picks" aria-labelledby="picks-h">
+    <div class="sechead"><h2 id="picks-h">Picks of the month</h2><span id="picksMonth"></span></div>
+    <p class="fine picks-note">Amazon links are affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. Other links earn me nothing.</p>
+    <div class="picks">
+      <article class="card pick" style="--tint:#30d158">
+        <div class="media m-photo"><img src="gear-pedal.jpg" alt="Tee&#8217;s Sonicake Pocket Control foot controller" width="960" height="240" loading="lazy"></div>
+        <div class="kicker">Gear</div>
+        <h3>Sonicake Pocket Control</h3>
+        <p>A tiny wireless foot pedal with four switches. I use it to start, pause and skip through my practice routine without taking my hands off the bass.</p>
+        <div class="btnrow"><a class="pill solid" id="gearBuy" href="https://www.amazon.com/dp/B0GS2B372S" rel="sponsored noopener">See it on Amazon</a></div>
+      </article>
+      <article class="card pick" style="--tint:#40c8e0">
+        <div class="media m-cover"><img src="book-effortless-mastery.jpg" alt="Cover of Effortless Mastery by Kenny Werner" width="240" height="360" loading="lazy"></div>
+        <div class="kicker">Book</div>
+        <h3>Effortless Mastery</h3>
+        <p>Kenny Werner on playing from calm instead of fear, and practicing until what you know becomes natural. It changed how a lot of players practice.</p>
+        <div class="btnrow">
+          <a class="pill solid" id="bookBuy" href="#" rel="sponsored noopener">Get it on Amazon</a>
+          <a class="pill soft" href="https://www.audible.com/pd/Effortless-Mastery-Audiobook/B09D582N3C" rel="noopener">Audible sample</a>
         </div>
-      </div>
+      </article>
+      <article class="card pick" style="--tint:#8e6cff">
+        <div class="media m-icon"><svg aria-hidden="true"><use href="#i-music"/></svg></div>
+        <div class="kicker">Tool</div>
+        <h3>Scaler 3</h3>
+        <p>The chord plugin I reach for when I&#8217;m writing. It suggests progressions in any key and plays them back, so I can try ideas fast.</p>
+        <div class="btnrow"><a class="pill soft" href="https://www.scalermusic.com/" rel="noopener">Learn more</a></div>
+      </article>
     </div>
   </section>
 
@@ -298,9 +291,9 @@
   </div>
 </aside>
 
-<script src="common.js?v=20261205g"></script>
-<script src="glossary.js?v=20261205g"></script>
-<script src="home.js?v=20261205g"></script>
-<script src="contact.js?v=20261205g"></script>
+<script src="common.js?v=20261205h"></script>
+<script src="glossary.js?v=20261205h"></script>
+<script src="home.js?v=20261205h"></script>
+<script src="contact.js?v=20261205h"></script>
 </body>
 </html>

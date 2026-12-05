@@ -1,14 +1,12 @@
 // Settings to fill in: the Amazon Associates tracking tag (from the owner's Associates account).
-const AMAZON_TAG = '';
+const AMAZON_TAG = 'thierrypeliss-20';
 const BOOK_ASIN_SEARCH = 'Effortless Mastery Kenny Werner';
-const GEAR_SEARCH = 'Sonicake Pocket Control';
 
 const today = new Date();
 document.getElementById('todayDate').textContent = today.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
-document.getElementById('bookMonth').textContent = today.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
+document.getElementById('picksMonth').textContent = today.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
 document.getElementById('bookBuy').href = 'https://www.amazon.com/s?k=' + encodeURIComponent(BOOK_ASIN_SEARCH) + (AMAZON_TAG ? '&tag=' + AMAZON_TAG : '');
-document.getElementById('gearMonth').textContent = today.toLocaleDateString(undefined, { month: 'long' });
-document.getElementById('gearBuy').href = 'https://www.amazon.com/s?k=' + encodeURIComponent(GEAR_SEARCH) + (AMAZON_TAG ? '&tag=' + AMAZON_TAG : '');
+if (AMAZON_TAG) document.getElementById('gearBuy').href += '?tag=' + AMAZON_TAG;
 
 // Daily inspiration: same quote all day, a new one tomorrow (the app's rule)
 fetch('data/quotes.json?v=20261205').then(r => r.json()).then(qs => {
@@ -76,7 +74,7 @@ document.getElementById('ytBtn').onclick = function () {
 // Tab bar follows the section in view
 const tabs = [...document.querySelectorAll('.tabbar a')];
 function mark(id) { tabs.forEach(t => t.classList.toggle('on', t.getAttribute('href') === '#' + id)); }
-const map = { top: 'top', today: 'top', apps: 'apps', music: 'music', watch: 'music', practice: 'practice', book: 'practice', contact: 'contact' };
+const map = { top: 'top', apps: 'apps', music: 'music', watch: 'music', practice: 'practice', picks: 'practice', contact: 'contact' };
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && scrollY >= 120) mark(map[e.target.id]); }), { rootMargin: '-45% 0px -50% 0px' });
-['today', 'apps', 'music', 'watch', 'practice', 'book', 'contact'].forEach(id => io.observe(document.getElementById(id)));
+['apps', 'music', 'watch', 'practice', 'picks', 'contact'].forEach(id => io.observe(document.getElementById(id)));
 addEventListener('scroll', () => { if (scrollY < 120) mark('top'); else if (innerHeight + scrollY >= document.body.scrollHeight - 4) mark('contact'); }, { passive: true });

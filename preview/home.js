@@ -1,11 +1,14 @@
 // Settings to fill in: the Amazon Associates tracking tag (from the owner's Associates account).
 const AMAZON_TAG = '';
 const BOOK_ASIN_SEARCH = 'Effortless Mastery Kenny Werner';
+const GEAR_SEARCH = 'Sonicake Pocket Control';
 
 const today = new Date();
 document.getElementById('todayDate').textContent = today.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
 document.getElementById('bookMonth').textContent = today.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
 document.getElementById('bookBuy').href = 'https://www.amazon.com/s?k=' + encodeURIComponent(BOOK_ASIN_SEARCH) + (AMAZON_TAG ? '&tag=' + AMAZON_TAG : '');
+document.getElementById('gearMonth').textContent = today.toLocaleDateString(undefined, { month: 'long' });
+document.getElementById('gearBuy').href = 'https://www.amazon.com/s?k=' + encodeURIComponent(GEAR_SEARCH) + (AMAZON_TAG ? '&tag=' + AMAZON_TAG : '');
 
 // Daily inspiration: same quote all day, a new one tomorrow (the app's rule)
 fetch('data/quotes.json?v=20261205').then(r => r.json()).then(qs => {

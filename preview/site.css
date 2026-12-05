@@ -220,3 +220,12 @@ footer .social { margin-bottom: 14px; } footer p { margin: 0; }
 .term .termhead { flex-wrap: wrap; } .term .cat { white-space: nowrap; } .term .hear { margin-left: auto; }
 @media (max-width: 600px) { .days { grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); } .days button { min-height: 40px; } }
 html, body { overflow-x: clip; }
+
+/* Today: quote + gear of the month share the left column */
+.stack { display: flex; flex-direction: column; gap: 14px; }
+.stack > .card + .card { margin-top: 0; }
+.gearhead { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+.gearic { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, #30d158, #0a84ff); }
+.gearic svg { width: 30px; height: 30px; }
+.gear h3 { margin: 2px 0 0; font-size: 22px; }
+.gear > p { margin: 0 0 12px; color: var(--muted); }

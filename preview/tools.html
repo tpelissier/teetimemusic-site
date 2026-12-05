@@ -6,21 +6,21 @@
 <meta name="robots" content="noindex">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Free metronome and tuner · TeeTimeMusic</title>
-<meta name="description" content="A free online metronome and chromatic tuner for musicians, from the makers of Fret Recall and Daily Maestro.">
+<title>Free metronome · TeeTimeMusic</title>
+<meta name="description" content="A free online metronome for musicians, with tap tempo and time signatures, from the makers of Fret Recall and Daily Maestro.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#07080c">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:site_name" content="TeeTimeMusic">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free metronome and tuner · TeeTimeMusic">
-<meta property="og:description" content="A free online metronome and chromatic tuner for musicians, from the makers of Fret Recall and Daily Maestro.">
+<meta property="og:title" content="Free metronome · TeeTimeMusic">
+<meta property="og:description" content="A free online metronome for musicians, with tap tempo and time signatures, from the makers of Fret Recall and Daily Maestro.">
 <meta property="og:image" content="https://teetimemusic.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site.css?v=20261205q">
+<link rel="stylesheet" href="site.css?v=20261205r">
 <style>
   .bpm { font-size: clamp(64px, 12vw, 96px); font-weight: 800; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
   .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
@@ -30,6 +30,7 @@
   .beats span { flex: 1; height: 14px; border-radius: 7px; background: rgba(255,255,255,.08); transition: background .05s; }
   .beats span.on { background: var(--coral); } .beats span.on.first { background: #ffd0c2; }
   select { background: var(--surface2); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 16px; }
+  .solo { max-width: 560px; }
   .note { font-size: clamp(72px, 14vw, 110px); font-weight: 800; line-height: 1; letter-spacing: -.03em; }
   .note sub { font-size: .35em; color: var(--muted); font-weight: 600; }
   .gauge { position: relative; height: 18px; border-radius: 9px; margin-top: 18px; background: linear-gradient(90deg, #ff453a, #ffb547 35%, #30d158 47% 53%, #ffb547 65%, #ff453a); opacity: .9; }
@@ -80,7 +81,7 @@
   </header>
   <h1 class="title">Practice tools</h1>
   <p style="color:var(--muted);margin:-6px 0 16px">Free, in your browser. For the full set, with practice logs, routines and streaks, get Daily Maestro when it launches.</p>
-  <div class="grid2">
+  <div class="solo">
     <div class="card" id="metronome" style="--tint:#ff7a59">
       <div class="kicker">Metronome</div>
       <div class="row" style="justify-content:space-between;margin-top:6px">
@@ -98,17 +99,6 @@
         <select id="meter"><option value="2">2/4</option><option value="3">3/4</option><option value="4" selected>4/4</option><option value="5">5/4</option><option value="6">6/8</option><option value="7">7/8</option></select>
       </div>
     </div>
-    <div class="card" id="tuner" style="--tint:#30d158">
-      <div class="kicker">Tuner</div>
-      <div style="text-align:center;margin-top:10px"><div class="note" id="note">&#9835;</div><div class="cents" id="cents">Press Start and play one note</div></div>
-      <div class="gauge" aria-hidden="true"><i id="needle"></i></div>
-      <div class="row">
-        <button class="pill solid" id="tStart" style="--tint:#30d158">Start tuner</button>
-        <label for="a4" class="sr">Reference A4</label>
-        <select id="a4"><option>440</option><option>441</option><option>442</option><option>443</option></select>
-      </div>
-      <p class="fine">Uses your microphone on this device only. No sound is recorded or sent anywhere.</p>
-    </div>
   </div>
   <footer><div class="social"><a href="https://open.spotify.com/artist/6BVcOOcvfREKb3u8ylHEZp" rel="me noopener" aria-label="itmusicman on Spotify"><svg aria-hidden="true"><use href="#s-spotify"/></svg></a><a href="https://www.youtube.com/@itmusicman" rel="me noopener" aria-label="itmusicman on YouTube"><svg aria-hidden="true"><use href="#s-youtube"/></svg></a><a href="https://www.instagram.com/itmusicman/" rel="me noopener" aria-label="itmusicman on Instagram"><svg aria-hidden="true"><use href="#s-instagram"/></svg></a><a href="https://www.tiktok.com/@itmusicman" rel="me noopener" aria-label="itmusicman on TikTok"><svg aria-hidden="true"><use href="#s-tiktok"/></svg></a><a href="https://www.facebook.com/Itmusicman/" rel="me noopener" aria-label="itmusicman on Facebook"><svg aria-hidden="true"><use href="#s-facebook"/></svg></a></div><p>&copy; 2026 TeeTimeMusic LLC</p><small>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</small></footer>
 </div>
@@ -118,7 +108,6 @@
   <h3>Practice</h3>
   <div class="tools">
     <a href="tools.html#metronome"><span class="ic" style="background:#ff7a59"><svg aria-hidden="true"><use href="#i-metro"/></svg></span>Metronome</a>
-    <a href="tools.html#tuner"><span class="ic" style="background:#30d158"><svg aria-hidden="true"><use href="#i-tuner"/></svg></span>Tuner</a>
     <a href="glossary.html"><span class="ic" style="background:#8e6cff"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Maestro&#8217;s Glossary</a>
     <a href="index.html#practice" data-close><span class="ic" style="background:#ff4f9a"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>Monthly challenge</a>
   </div>
@@ -145,7 +134,7 @@
     <a href="index.html#apps" data-close><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>App privacy</a>
   </div>
 </aside>
-<script src="common.js?v=20261205q"></script>
-<script src="tools.js?v=20261205q"></script>
+<script src="common.js?v=20261205r"></script>
+<script src="tools.js?v=20261205r"></script>
 </body>
 </html>

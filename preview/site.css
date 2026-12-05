@@ -177,9 +177,6 @@ footer small { display: block; margin-top: 8px; font-size: 12px; max-width: 640p
 .topbar .glassbtn { justify-self: end; }
 .brand { justify-self: start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--text); font-size: 20px; letter-spacing: -.02em; }
 .brand b { font-weight: 800; } .brand .bm { font-weight: 500; color: var(--muted); margin-left: -8px; }
-.brandmark { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; color: #fff;
-  background: conic-gradient(from 210deg, #ff4f9a, #8e6cff, #0a84ff, #40c8e0, #ffb547, #ff4f9a); }
-.brandmark svg { width: 17px; height: 17px; }
 @media (hover: hover) { .brand:hover { text-decoration: none; } }
 .tabbar { display: flex; gap: 2px; padding: 4px; border-radius: 999px; border: 1px solid var(--glass-line); background: var(--glass);
   backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); box-shadow: var(--shadow); }

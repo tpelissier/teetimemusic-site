@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://toolbox.marketingtools.apple.com https://covers.openlibrary.org https://archive.org https://*.us.archive.org; media-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src https://www.youtube-nocookie.com; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://toolbox.marketingtools.apple.com https://covers.openlibrary.org https://archive.org https://*.us.archive.org; media-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self' https://app.kit.com; upgrade-insecure-requests">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -20,7 +20,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="site.css?v=20261205r">
+<link rel="stylesheet" href="site.css?v=20261205s">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","@id":"https://teetimemusic.com/#org","name":"TeeTimeMusic LLC","url":"https://teetimemusic.com/","logo":"https://teetimemusic.com/apple-touch-icon.png",
@@ -231,13 +231,18 @@
   </section>
 
   <section id="contact" aria-labelledby="contact-h">
-    <div class="sechead"><h2 id="contact-h">App support</h2></div>
-    <div class="card support" style="--tint:#8e6cff">
-      <p class="lead">Questions about an app, or found a bug? The support pages have answers and a way to reach Tee.</p>
-      <div class="btnrow">
-        <a class="pill solid" href="https://dailymaestro.net/fretrecall/support.html">Fret Recall support</a>
-        <a class="pill soft" href="https://dailymaestro.net/support.html">Daily Maestro support</a>
-      </div>
+    <div class="sechead"><h2 id="contact-h">Stay in touch</h2></div>
+    <div class="card join" style="--tint:#ff7a59">
+      <div class="kicker">Newsletter</div>
+      <h3>A monthly note from Tee</h3>
+      <p class="lead">New music first, practice tips, and news about the apps. One email a month, no spam, unsubscribe anytime.</p>
+      <form class="joinform" action="https://app.kit.com/forms/10289056/subscriptions" method="post">
+        <label class="sr" for="joinEmail">Email address</label>
+        <input id="joinEmail" type="email" name="email_address" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+        <button class="pill solid" type="submit">Join the list</button>
+      </form>
+      <p class="fine">You'll get one email to confirm. Your address is kept by Kit, my newsletter service, and never shared or sold.</p>
+      <p class="supportline">App questions? <a href="https://dailymaestro.net/fretrecall/support.html">Fret Recall support</a> &middot; <a href="https://dailymaestro.net/support.html">Daily Maestro support</a></p>
     </div>
     <div class="card" style="--tint:#40c8e0">
       <div class="kicker">About</div>
@@ -275,13 +280,13 @@
   </div>
   <h3>Get in touch</h3>
   <div class="tools">
-    <a href="index.html#contact" data-close><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>App support</a>
+    <a href="index.html#contact" data-close><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Join the list</a>
     <a href="index.html#apps" data-close><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>App privacy</a>
   </div>
 </aside>
 
-<script src="common.js?v=20261205r"></script>
-<script src="glossary.js?v=20261205r"></script>
-<script src="home.js?v=20261205r"></script>
+<script src="common.js?v=20261205s"></script>
+<script src="glossary.js?v=20261205s"></script>
+<script src="home.js?v=20261205s"></script>
 </body>
 </html>

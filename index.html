@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeeTimeMusic LLC</title>
+<meta name="description" content="TeeTimeMusic LLC makes apps for musicians who practice every day: Fret Recall and Daily Maestro.">
+<style>
+  :root {
+    --bg: #120c09; --bg2: #1d1310; --card: #22170f; --line: #3a2a1f;
+    --text: #f6efe7; --muted: #b9a999; --amber: #ffb547; --blue: #0a84ff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: radial-gradient(1200px 600px at 50% -10%, #3a2219 0%, var(--bg) 60%) fixed, var(--bg);
+    color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--amber); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 96px 0 56px; text-align: center; }
+  .mark { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; letter-spacing: .18em;
+          text-transform: uppercase; color: var(--muted); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--amber);
+         box-shadow: 0 0 12px 3px rgba(255,181,71,.55); }
+  h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1.05; margin: 18px 0 14px; letter-spacing: -.02em; font-weight: 800; }
+  .lede { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); margin: 0; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; padding-bottom: 72px; }
+  .app { background: linear-gradient(180deg, var(--bg2), var(--card)); border: 1px solid var(--line);
+         border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+  .app img { width: 88px; height: 88px; border-radius: 20px; display: block;
+             box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+  .app h2 { margin: 0; font-size: 26px; letter-spacing: -.01em; }
+  .app p { margin: 0; color: var(--muted); flex: 1; }
+  .btn { align-self: flex-start; display: inline-block; padding: 11px 20px; border-radius: 999px;
+         font-weight: 600; font-size: 15px; }
+  .fr .btn { background: var(--amber); color: #2a1a0e; }
+  .dm .btn { background: transparent; color: #7cbcff; border: 1px solid rgba(10,132,255,.6); cursor: default; }
+  .dm .btn:hover { text-decoration: none; }
+  .fr { border-top: 3px solid var(--amber); }
+  .dm { border-top: 3px solid var(--blue); }
+  .info { border-top: 1px solid var(--line); padding: 40px 0 56px; display: grid; gap: 28px;
+          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .info h3 { margin: 0 0 6px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .info p { margin: 0; }
+  footer { color: var(--muted); font-size: 14px; padding: 0 0 48px; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark"><span class="dot" aria-hidden="true"></span>TeeTimeMusic LLC</div>
+      <h1>Apps for musicians who practice every day.</h1>
+      <p class="lede">Made by a working musician, for the hours you put in on your instrument.</p>
+    </header>
+
+    <main class="apps">
+      <section class="app fr" aria-labelledby="fr-title">
+        <img src="fret-recall-icon.png" alt="Fret Recall app icon: a lit note on a bass fretboard">
+        <h2 id="fr-title">Fret Recall</h2>
+        <p>Learn every note on the bass and guitar neck, with drills that find your weak spots.</p>
+        <a class="btn" href="https://apps.apple.com/app/id6819912638">View on the App Store</a>
+      </section>
+      <section class="app dm" aria-labelledby="dm-title">
+        <img src="daily-maestro-icon.png" alt="Daily Maestro app icon: a conductor silhouette on blue">
+        <h2 id="dm-title">Daily Maestro</h2>
+        <p>A practice companion for logging sessions, learning songs section by section, and building routines.</p>
+        <span class="btn">Coming soon</span>
+      </section>
+    </main>
+
+    <section class="info">
+      <div><h3>Contact</h3><p><a href="mailto:tee@teetimemusic.com">tee@teetimemusic.com</a></p></div>
+      <div><h3>Privacy</h3><p>Our apps don't collect your data.<br>
+        <a href="https://dailymaestro.net/fretrecall/privacy.html">Fret Recall privacy policy</a><br>
+        <a href="https://dailymaestro.net/privacy.html">Daily Maestro privacy policy</a></p></div>
+    </section>
+
+    <footer>&copy; 2026 TeeTimeMusic LLC, Bedford, Massachusetts</footer>
+  </div>
+</body>
+</html>

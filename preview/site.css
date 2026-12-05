@@ -249,3 +249,10 @@ html, body { overflow-x: clip; }
 .pick .altfmt { margin-top: auto; align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center;
   font-size: 15px; font-weight: 600; color: color-mix(in srgb, var(--tint) 60%, white); }
 .pick .altfmt + .btnrow { margin-top: 0; }
+/* Watch: vertical Short beside its story */
+.watch { display: grid; grid-template-columns: 240px 1fr; gap: 22px; align-items: center; }
+.video.v916 { aspect-ratio: 9/16; }
+.watch h3 { margin: 4px 0 8px; font-size: 22px; }
+.watch p { margin: 0 0 14px; }
+@media (max-width: 700px) { .watch { grid-template-columns: 150px 1fr; gap: 16px; } .watch h3 { font-size: 19px; } }
+@media (max-width: 420px) { .watch { grid-template-columns: 1fr; } .video.v916 { width: min(62vw, 240px); justify-self: center; } }

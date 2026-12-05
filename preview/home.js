@@ -67,8 +67,8 @@ audio.onended = () => current && current.querySelector('.ring').style.setPropert
 // YouTube loads only when pressed
 document.getElementById('ytBtn').onclick = function () {
   const f = document.createElement('iframe');
-  f.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=OLAK5uy_lSo96qQU-yKAe00hCcXglt1fOWKJOb0es&autoplay=1';
-  f.title = 'It\'s Tee Time by itmusicman'; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; this.replaceWith(f);
+  f.src = this.dataset.yt;
+  f.title = this.dataset.title; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; this.replaceWith(f);
 };
 
 // Tab bar follows the section in view

@@ -256,3 +256,4 @@ html, body { overflow-x: clip; }
 .watch p { margin: 0 0 14px; }
 @media (max-width: 700px) { .watch { grid-template-columns: 150px 1fr; gap: 16px; } .watch h3 { font-size: 19px; } }
 @media (max-width: 420px) { .watch { grid-template-columns: 1fr; } .video.v916 { width: min(62vw, 240px); justify-self: center; } }
+.support .lead { margin: 0 0 14px; color: var(--muted); }

@@ -5,6 +5,7 @@ const today = new Date();
 document.getElementById('todayDate').textContent = today.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
 document.getElementById('picksMonth').textContent = today.toLocaleDateString(undefined, { month: 'long', year: 'numeric' });
 if (AMAZON_TAG) document.getElementById('bookBuy').href += '?tag=' + AMAZON_TAG;
+if (AMAZON_TAG) document.getElementById('bookAudio').href += '?tag=' + AMAZON_TAG;
 if (AMAZON_TAG) document.getElementById('gearBuy').href += '?tag=' + AMAZON_TAG;
 
 // Daily inspiration: same quote all day, a new one tomorrow (the app's rule)

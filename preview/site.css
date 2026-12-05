@@ -246,3 +246,6 @@ html, body { overflow-x: clip; }
 .pick .media.m-cover img { height: 104px; width: auto; border-radius: 4px; box-shadow: 0 8px 20px rgba(0,0,0,.5); }
 .pick .media.m-icon { background: linear-gradient(135deg, #8e6cff, #ff4f9a); color: #fff; }
 .pick .media.m-icon svg { width: 48px; height: 48px; }
+.pick .altfmt { margin-top: auto; align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center;
+  font-size: 15px; font-weight: 600; color: color-mix(in srgb, var(--tint) 60%, white); }
+.pick .altfmt + .btnrow { margin-top: 0; }

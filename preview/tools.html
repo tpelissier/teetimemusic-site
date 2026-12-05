@@ -8,7 +8,17 @@
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#07080c">
-<link rel="stylesheet" href="site.css?v=20261205">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:site_name" content="TeeTimeMusic">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free metronome and tuner · TeeTimeMusic">
+<meta property="og:description" content="A free online metronome and chromatic tuner for musicians, from the makers of Fret Recall and Daily Maestro.">
+<meta property="og:image" content="https://teetimemusic.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
 <style>
   .bpm { font-size: clamp(64px, 12vw, 96px); font-weight: 800; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
   .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
@@ -92,7 +102,7 @@
   <a href="index.html#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg>Contact</a>
 </nav>
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Tools" aria-hidden="true">
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Tools" aria-hidden="true">
   <header><h2>Tools</h2><button class="glassbtn" id="closeBtn" aria-label="Close tools"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
   <h3>Practice</h3>
   <div class="tools">
@@ -120,11 +130,11 @@
   </div>
   <h3>Get in touch</h3>
   <div class="tools">
-    <a href="mailto:tee@teetimemusic.com"><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Email Tee</a>
-    <a href="https://dailymaestro.net/privacy.html"><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>Privacy</a>
+    <a href="index.html#contact" data-close><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Contact Tee</a>
+    <a href="index.html#apps" data-close><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>App privacy</a>
   </div>
 </aside>
-<script src="common.js?v=20261205"></script>
-<script src="tools.js?v=20261205"></script>
+<script src="common.js?v=20261205b"></script>
+<script src="tools.js?v=20261205b"></script>
 </body>
 </html>

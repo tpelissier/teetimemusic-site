@@ -8,7 +8,25 @@
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#07080c">
-<link rel="stylesheet" href="site.css?v=20261205">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:site_name" content="TeeTimeMusic">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TeeTimeMusic · Music, and the apps that help you play it">
+<meta property="og:description" content="TeeTimeMusic makes Fret Recall and Daily Maestro, practice apps for musicians, and LoFi music by itmusicman. Free metronome, tuner, music glossary and a daily dose of inspiration.">
+<meta property="og:image" content="https://teetimemusic.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://teetimemusic.com/#org","name":"TeeTimeMusic LLC","url":"https://teetimemusic.com/","logo":"https://teetimemusic.com/apple-touch-icon.png",
+  "sameAs":["https://open.spotify.com/artist/6BVcOOcvfREKb3u8ylHEZp","https://www.youtube.com/channel/UCzY0B1D-aGcYIlo43ZpuVEw"]},
+ {"@type":"MobileApplication","name":"Fret Recall","operatingSystem":"iOS","applicationCategory":"EducationApplication","url":"https://apps.apple.com/app/id6819912638","publisher":{"@id":"https://teetimemusic.com/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+ {"@type":"MusicGroup","name":"itmusicman","genre":["Lo-fi","Chillhop"],"sameAs":["https://open.spotify.com/artist/6BVcOOcvfREKb3u8ylHEZp"]}
+]}
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -67,7 +85,7 @@
       <div class="app">
         <img src="fret-recall-icon.png" alt="Fret Recall app icon">
         <div><div class="kicker">On the App Store</div><h3>Fret Recall</h3><p>Learn every note on the bass and guitar neck, with drills that find your weak spots. 4- and 5-string bass and 6-string guitar.</p></div>
-        <a class="pill solid" href="https://apps.apple.com/app/id6819912638">App Store</a>
+        <a class="badge" href="https://apps.apple.com/app/id6819912638"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download Fret Recall on the App Store" width="135" height="45"></a>
       </div>
     </div>
     <div class="card" style="--tint:#0a84ff">
@@ -77,6 +95,7 @@
         <span class="pill soft">Coming soon</span>
       </div>
     </div>
+    <p class="privacy"><svg aria-hidden="true"><use href="#i-lock"/></svg><span><b>Privacy:</b> neither app collects any data. Read the <a href="https://dailymaestro.net/fretrecall/privacy.html">Fret Recall</a> and <a href="https://dailymaestro.net/privacy.html">Daily Maestro</a> privacy policies.</span></p>
   </section>
 
   <section id="music" aria-labelledby="music-h">
@@ -179,24 +198,41 @@
             <a class="pill solid" id="bookBuy" href="#" rel="sponsored noopener">Get it on Amazon</a>
             <a class="pill soft" href="https://www.audible.com/pd/Effortless-Mastery-Audiobook/B09D582N3C" rel="noopener">Hear a sample on Audible</a>
           </div>
-          <p class="fine">As an Amazon Associate I earn from qualifying purchases.</p>
+          <p class="fine">The Amazon button is an affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
         </div>
       </div>
     </div>
   </section>
 
   <section id="contact" aria-labelledby="contact-h">
-    <div class="sechead"><h2 id="contact-h">About &amp; contact</h2></div>
+    <div class="sechead"><h2 id="contact-h">Contact Tee</h2><span>Usually replies within a few days</span></div>
     <div class="card" style="--tint:#8e6cff">
-      <div class="info">
-        <div><h3>About</h3><p style="margin:0">TeeTimeMusic is the home of Tee, a musician who also builds software. The apps grew out of his own practice, and the music is made in the same studio.</p></div>
-        <div><h3>Contact</h3><p style="margin:0"><a href="mailto:tee@teetimemusic.com">tee@teetimemusic.com</a></p></div>
-        <div><h3>Privacy</h3><p style="margin:0">The apps collect no data. <a href="https://dailymaestro.net/privacy.html">Privacy policy</a></p></div>
-      </div>
+      <form id="contactForm" class="form" novalidate>
+        <p class="lead">App question, music for your project, a gig, or just saying hi. Send a note and Tee will get back to you.</p>
+        <div class="two">
+          <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+        </div>
+        <div class="field"><label for="cf-topic">What&#8217;s it about?</label>
+          <select id="cf-topic" name="topic" required>
+            <option value="" disabled selected>Choose one</option>
+            <optgroup label="Apps"><option>Fret Recall help or feedback</option><option>Daily Maestro (coming soon)</option></optgroup>
+            <optgroup label="Hire Tee"><option>Music for a radio or podcast promo</option><option>Music for a children&#8217;s book or video</option><option>Song demo production</option><option>Live event or musician for hire</option><option>Other music project</option></optgroup>
+            <optgroup label="Other"><option>Press or collaboration</option><option>Something else</option></optgroup>
+          </select></div>
+        <div class="field"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="5" required></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="cf-web">Leave this empty</label><input id="cf-web" name="botcheck" tabindex="-1" autocomplete="off"></div>
+        <div class="row-end"><button class="pill solid" type="submit" id="cf-send">Send message</button><p class="fine" style="margin:0">Your email is used only to reply to you.</p></div>
+        <p class="status" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="card" style="--tint:#40c8e0">
+      <div class="kicker">About</div>
+      <p style="margin:6px 0 0">TeeTimeMusic is the home of Tee, a musician who also builds software. The apps grew out of his own practice, and the music is made in the same studio.</p>
     </div>
   </section>
 
-  <footer>&copy; 2026 TeeTimeMusic LLC</footer>
+  <footer>&copy; 2026 TeeTimeMusic LLC<br><small>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</small></footer>
 </div>
 <nav class="tabbar" aria-label="Sections">
   <a href="#top" class="on"><svg aria-hidden="true"><use href="#i-home"/></svg>Home</a>
@@ -206,7 +242,7 @@
   <a href="#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg>Contact</a>
 </nav>
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Tools" aria-hidden="true">
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Tools" aria-hidden="true">
   <header><h2>Tools</h2><button class="glassbtn" id="closeBtn" aria-label="Close tools"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header>
   <h3>Practice</h3>
   <div class="tools">
@@ -234,13 +270,14 @@
   </div>
   <h3>Get in touch</h3>
   <div class="tools">
-    <a href="mailto:tee@teetimemusic.com"><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Email Tee</a>
-    <a href="https://dailymaestro.net/privacy.html"><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>Privacy</a>
+    <a href="index.html#contact" data-close><span class="ic" style="background:#5e5ce6"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>Contact Tee</a>
+    <a href="index.html#apps" data-close><span class="ic" style="background:#636366"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>App privacy</a>
   </div>
 </aside>
 
-<script src="common.js?v=20261205"></script>
-<script src="glossary.js?v=20261205"></script>
-<script src="home.js?v=20261205"></script>
+<script src="common.js?v=20261205b"></script>
+<script src="glossary.js?v=20261205b"></script>
+<script src="home.js?v=20261205b"></script>
+<script src="contact.js?v=20261205b"></script>
 </body>
 </html>
